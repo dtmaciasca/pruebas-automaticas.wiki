@@ -24,7 +24,7 @@ El grupo se reunió para dividir tareas y comentar los resultados de la investig
 
 ## Ghost
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pngkey.com%2Fdetail%2Fu2w7o0o0a9o0a9u2_ghost-ghost-cms-logo%2F&psig=AOvVaw0BIJPuuqDWEtSokZaTQb7H&ust=1580657234143000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJDcwpvVsOcCFQAAAAAdAAAAABAD)
+![](https://www.pngkey.com/png/detail/321-3216011_ghost-ghost-cms-logo.png)
 
 **_Página:_** [https://ghost.org/](https://ghost.org/)
 
