@@ -22,7 +22,7 @@ Durante la semana el grupo iba comentando sus hallazgos en las aplicaciones anal
 
 El grupo se reunió para dividir tareas y comentar los resultados de la investigación. Las conclusiones fueron las siguientes:
 
-### Ghost
+## Ghost
 
 **_Página:_** [https://ghost.org/](https://ghost.org/)
 
@@ -34,7 +34,7 @@ El grupo se reunió para dividir tareas y comentar los resultados de la investig
 
 **_Inconvenientes:_** Ninguno. La instalación y uso fueron sencillas. Se siguieron las [instrucciones](https://github.com/TryGhost/Ghost) provistas por la compañia. Más detalles [aquí](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Setup-aplicaciones-y-ambiente).
 
-### Wikipedia
+## Wikipedia
 
 **_Página:_** [https://www.wikipedia.org/](https://www.wikipedia.org/)
 
@@ -46,7 +46,7 @@ El grupo se reunió para dividir tareas y comentar los resultados de la investig
 
 **_Inconvenientes:_** Ninguno. La instalación y uso fueron sencillas. Se siguieron las [instrucciones](https://www.mediawiki.org/wiki/Wikimedia_Apps/Team/Android/App_hacking) provistas por la compañia. Más detalles [aquí](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Setup-aplicaciones-y-ambiente).
 
-### Habitica
+## Habitica
 
 **_Página:_** [https://habitica.com](https://habitica.com)
 
