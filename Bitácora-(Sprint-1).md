@@ -24,7 +24,11 @@ El grupo se reunió para dividir tareas y comentar los resultados de la investig
 
 ### Ghost
 
+**_Página:_** [https://ghost.org/](https://ghost.org/)
+
 **_Descripción:_** Ghost es el CMS de software libre más popular en la actualidad con más de dos millones de instalaciones desde 2013. Está desarrollado en Node.js y tiene una versión headless que simplifica y vuelve más eficiente la ejecución de todo tipo de pruebas. Además es altamente personalizable ya que cuenta con integración con herramientas populares tales como Slack, Spotify, Youtube, entre muchas otras.
+
+**_Repositorio:_** https://github.com/TryGhost/Ghost
 
 **_Tecnología:_** Node.js.
 
@@ -32,7 +36,11 @@ El grupo se reunió para dividir tareas y comentar los resultados de la investig
 
 ### Wikipedia
 
+**_Página:_** [https://www.wikipedia.org/](https://www.wikipedia.org/)
+
 **_Descripción:_** Wikipedia es una enciclopedia de contenido libre. En la actualidad cuenta con más de un millón y medio de artículos y es escrita por usuarios voluntarios. Cualquier usuario puede crear, editar, corregir, o ampliar cualquier artículo dentro del programa.
+
+**_Repositorio:_** [https://github.com/Wikimedia/apps-Android-Wikipedia](https://github.com/Wikimedia/apps-Android-Wikipedia)
 
 **_Tecnología:_** Aplicación nativa de Android. Utiliza Java y WebViews.
 
@@ -40,7 +48,11 @@ El grupo se reunió para dividir tareas y comentar los resultados de la investig
 
 ### Habitica
 
+**_Página:_** [https://habitica.com](https://habitica.com)
+
 **_Descripción:_** Habitica es una aplicacíon _open source_ que permite tratar la vida de los usuarios como si fuera un juego de rol (Role Playing Game) para crear buenos hábitos. Los usuarios suben de nivel al cumplir objetivos, perder vida si no se cumplen, y ganar dinero virtual para comprar armas y armadura para el personaje virtual.
+
+**_Repositorio:_** [https://github.com/HabitRPG/habitica-android](https://github.com/HabitRPG/habitica-android)
 
 **_Tecnología:_** Aplicación nativa de Android. Utiliza Java.
 
