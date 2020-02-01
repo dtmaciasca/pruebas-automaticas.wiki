@@ -13,3 +13,7 @@ Las aplicaciones analizadas fueron las siguientes:
 
 * Wikipedia: [https://github.com/Wikimedia/apps-Android-Wikipedia](https://github.com/Wikimedia/apps-Android-Wikipedia)
 * Habitica: [https://github.com/HabitRPG/habitica-android](https://github.com/HabitRPG/habitica-android)
+
+***
+
+# Enero 31, 2020
