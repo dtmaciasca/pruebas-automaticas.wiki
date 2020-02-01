@@ -36,6 +36,6 @@ El grupo se reunió para dividir tareas y comentar los resultados de la investig
 
 **_Tecnología:_** Aplicación nativa de Android. Utiliza Java y WebViews.
 
-**_Inconvenientes:_** Ninguno. La instalación y uso fueron sencillas. Se siguieron las instrucciones provistas por la compañia. Más detalles [aquí](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Setup-aplicaciones-y-ambiente).
+**_Inconvenientes:_** Ninguno. La instalación y uso fueron sencillas. Se siguieron las [instrucciones](https://www.mediawiki.org/wiki/Wikimedia_Apps/Team/Android/App_hacking) provistas por la compañia. Más detalles [aquí](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Setup-aplicaciones-y-ambiente).
 
 ### Habitica
