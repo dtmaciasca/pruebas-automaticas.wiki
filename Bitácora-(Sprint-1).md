@@ -32,7 +32,7 @@ El grupo se reunió para dividir tareas y comentar los resultados de la investig
 
 ### Wikipedia
 
-**_Descripción:_** 
+**_Descripción:_** Wikipedia es una enciclopedia de contenido libre. En la actualidad cuenta con más de un millón y medio de artículos y es escrita por usuarios voluntarios. Cualquier usuario puede crear, editar, corregir, o ampliar cualquier artículo dentro del programa.
 
 **_Tecnología:_** Aplicación nativa de Android. Utiliza Java y WebViews.
 
