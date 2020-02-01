@@ -4,3 +4,4 @@
     1. [Setup aplicaciones y ambiente](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Setup-aplicaciones-y-ambiente)
 * [Pruebas exploratorias](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias)
     1. [Ghost](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias-(Ghost))
+    1. [Wikipedia](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias-(Wikipedia))
