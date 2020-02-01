@@ -22,7 +22,7 @@ Durante la semana el grupo iba comentando sus hallazgos en las aplicaciones anal
 
 El grupo se reunió para dividir tareas y comentar los resultados de la investigación. Las conclusiones fueron las siguientes:
 
-## Ghost
+## (Web) Ghost
 <img src="https://www.pngkey.com/png/detail/321-3216011_ghost-ghost-cms-logo.png" width="200">
 
 **_Página:_** [https://ghost.org/](https://ghost.org/)
@@ -35,7 +35,7 @@ El grupo se reunió para dividir tareas y comentar los resultados de la investig
 
 **_Inconvenientes:_** Ninguno. La instalación y uso fueron sencillas. Se siguieron las [instrucciones](https://github.com/TryGhost/Ghost) provistas por la compañia. Más detalles [aquí](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Setup-aplicaciones-y-ambiente).
 
-## Wikipedia
+## (Android) Wikipedia
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Wikipedia-logo-v2-es.svg/1200px-Wikipedia-logo-v2-es.svg.png" width="200">
 
 **_Página:_** [https://www.wikipedia.org/](https://www.wikipedia.org/)
@@ -48,7 +48,7 @@ El grupo se reunió para dividir tareas y comentar los resultados de la investig
 
 **_Inconvenientes:_** Ninguno. La instalación y uso fueron sencillas. Se siguieron las [instrucciones](https://www.mediawiki.org/wiki/Wikimedia_Apps/Team/Android/App_hacking) provistas por la compañia. Más detalles [aquí](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Setup-aplicaciones-y-ambiente).
 
-## Habitica
+## (Android) Habitica
 <img src="https://cdn.worldvectorlogo.com/logos/habitica.svg" width="200">
 
 **_Página:_** [https://habitica.com](https://habitica.com)
