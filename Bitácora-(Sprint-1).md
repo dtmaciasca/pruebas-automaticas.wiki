@@ -39,3 +39,13 @@ El grupo se reunió para dividir tareas y comentar los resultados de la investig
 **_Inconvenientes:_** Ninguno. La instalación y uso fueron sencillas. Se siguieron las [instrucciones](https://www.mediawiki.org/wiki/Wikimedia_Apps/Team/Android/App_hacking) provistas por la compañia. Más detalles [aquí](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Setup-aplicaciones-y-ambiente).
 
 ### Habitica
+
+**_Descripción:_** Habitica es una aplicacíon _open source_ que permite tratar la vida de los usuarios como si fuera un juego de rol (Role Playing Game) para crear buenos hábitos. Los usuarios suben de nivel al cumplir objetivos, perder vida si no se cumplen, y ganar dinero virtual para comprar armas y armadura para el personaje virtual.
+
+**_Tecnología:_** Aplicación nativa de Android. Utiliza Java.
+
+**_Inconvenientes:_** El grupo tuvo problemas instalando y usando la aplicación ya que no es compatible con la última versión estable de Android Studio. Además de esto, fue necesario quitar manualmente la integración con Apple (Apple login) ya que la aplicación no corría con este servicio.
+
+## Conclusiones
+
+El equipo decidió entonces usar Ghost (Web) y Wikipedia (Móvil) principalmente por los problemas de instalación que se tuvieron con Habitica.
