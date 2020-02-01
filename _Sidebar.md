@@ -1,2 +1,1 @@
-* prueba 1
-* prueba 2
+* [Home](https://github.com/dtmaciasca/pruebas-automaticas/wiki)
