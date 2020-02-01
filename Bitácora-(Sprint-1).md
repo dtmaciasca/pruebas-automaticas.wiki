@@ -24,6 +24,8 @@ El grupo se reunió para dividir tareas y comentar los resultados de la investig
 
 ## Ghost
 
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pngkey.com%2Fdetail%2Fu2w7o0o0a9o0a9u2_ghost-ghost-cms-logo%2F&psig=AOvVaw0BIJPuuqDWEtSokZaTQb7H&ust=1580657234143000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJDcwpvVsOcCFQAAAAAdAAAAABAD)
+
 **_Página:_** [https://ghost.org/](https://ghost.org/)
 
 **_Descripción:_** Ghost es el CMS de software libre más popular en la actualidad con más de dos millones de instalaciones desde 2013. Está desarrollado en Node.js y tiene una versión headless que simplifica y vuelve más eficiente la ejecución de todo tipo de pruebas. Además es altamente personalizable ya que cuenta con integración con herramientas populares tales como Slack, Spotify, Youtube, entre muchas otras.
