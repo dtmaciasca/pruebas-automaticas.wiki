@@ -20,4 +20,12 @@ Los últimos tres paquetes se pueden instalar directamente de Yarn utilizando el
 yarn global add knex-migrator grunt-cli ember-cli bower
 ~~~~
 
+### Código fuente
+
+El código fuente se encuentra en un repositorio público en Github. Se puede clonar del siguiente link.
+
+~~~~
+https://github.com/TryGhost/Ghost.git
+~~~~
+
 ## Wikipedia
