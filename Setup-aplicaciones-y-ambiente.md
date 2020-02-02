@@ -2,6 +2,9 @@
 
 En esta página se muestra el proceso de instalación y pasos necesarios para hacer correr las dos aplicaciones estudiadas.
 
+* [Ghost](#ghost)
+* [Wikipedia](#wikipedia)
+
 ## Ghost
 
 A continuación mostramos los pasos necesarios para instalar Ghost directamente desde el código fuente. Esta guía se basa en los pasos de la [guía oficial](https://ghost.org/docs/install/source/).
