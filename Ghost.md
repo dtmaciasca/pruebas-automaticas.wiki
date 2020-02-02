@@ -24,6 +24,22 @@ Estos posts se crean desde el panel de administrador ./ghost usando el editor po
 
 ![](https://ghost.org/images/docs/concepts/editor.png)
 
+### Dynamic cards
+
+Ghost permite agregar otro tipo de contenido más allá de texto: Audio, video, gráficas, datos, elementos interactivos. Estos contenidos se pueden agregar por medio de objetos llamados _Cards_.
+
+![](https://ghost.org/images/docs/concepts/cards.png)
+
+### Almacenamiento de documentos
+
+Internamente Ghost guarda los posts como [Mobiledoc](https://github.com/bustle/mobiledoc-kit/blob/master/MOBILEDOC.md). Este formato tiene varios beneficios como:
+
+* Agnóstico de plataforma: Es posible de ser renderisado sin un parseador HTML.
+* Eficiente para transferir: Comprime bien y limita la duplicación de contenido.
+* Extensible en tiempo de ejecución: Guarda contenido, no diseño ni estilos.
+
+![](https://ghost.org/images/docs/concepts/mobiledoc.png)
+
 ## Seguridad
 
 ## Configuración
