@@ -121,3 +121,4 @@ Ya que Ghost está hecho en Node.js, y este tiene el concepto de _ambientes_, el
 * config.development.json
 * config.production.json
 
+Para más información sobre el tipo de parámetros configurables, se puede visitar la [página de configuración oficial](https://ghost.org/docs/concepts/config/).
