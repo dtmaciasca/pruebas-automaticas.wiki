@@ -39,4 +39,56 @@ Ghost viene con un script de instalación que instala dependencias, inicializa l
 yarn setup
 ~~~~
 
+### Correr Ghost
+
+Para inicializar Ghost en modo Development, se corre el siguiente comando. Esto deja corriendo el programa en la siguiente dirección http://localhost:2368/.
+
+~~~~
+grunt dev
+~~~~
+
+### Correr pruebas de servidor
+
+~~~~
+grunt test-all
+# Run all tests
+
+grunt test-unit
+# Run unit tests
+
+grunt test-acceptance
+# Run acceptance tests
+
+grunt test-regression
+# Run regression tests
+
+grunt test:path/to/test.js
+# Run a single test
+
+grunt lint
+# Make sure your code doesn't suck
+~~~~
+
+### Correr pruebas de cliente
+
+~~~~
+ember test
+# Run all tests in Chrome + Firefox
+
+ember test --server
+# Run all tests, leave results open, and watch for changes
+
+ember test -f 'gh-my-component'
+# Run tests where `describe()` or `it()` matches supplied argument
+# Note: Case sensitive
+
+ember test --launch=chrome
+# Run all tests in Chrome only
+
+ember test -s -f 'Acceptance: Settings - General' --launch=chrome
+# Most useful test comment for continuous local development
+# Targets specific test of area being worked on
+# Only using Chrome to keep resource usage minimal
+~~~~
+
 ## Wikipedia
