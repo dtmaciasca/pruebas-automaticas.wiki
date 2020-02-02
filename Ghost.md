@@ -3,8 +3,10 @@ Ghost es un CMS escrito en Node JS orientado en la simplicidad, performance y ut
 * [Arquitectura](#arquitectura)
 * [Modelo de datos](#modelo-de-datos)
     * [Posts](#posts)
-    * [Dynamic cards](#dynamic-cards)
-    * [Almacenamiento de documentos](#almacenamiento-de-documentos)
+        * [Dynamic cards](#dynamic-cards)
+        * [Almacenamiento de documentos](#almacenamiento-de-documentos)
+    * [Páginas](#páginas)
+    * [Tags](#tags)
 * [Seguridad](#seguridad)
 * [Configuración](#configuración)
 
@@ -30,13 +32,13 @@ Estos posts se crean desde el panel de administrador ./ghost usando el editor po
 
 ![](https://ghost.org/images/docs/concepts/editor.png)
 
-## Dynamic cards
+### Dynamic cards
 
 Ghost permite agregar otro tipo de contenido más allá de texto: Audio, video, gráficas, datos, elementos interactivos. Estos contenidos se pueden agregar por medio de objetos llamados _Cards_.
 
 ![](https://ghost.org/images/docs/concepts/cards.png)
 
-## Almacenamiento de documentos
+### Almacenamiento de documentos
 
 Internamente Ghost guarda los posts como [Mobiledoc](https://github.com/bustle/mobiledoc-kit/blob/master/MOBILEDOC.md). Este formato tiene varios beneficios como:
 
@@ -45,6 +47,26 @@ Internamente Ghost guarda los posts como [Mobiledoc](https://github.com/bustle/m
 * Extensible en tiempo de ejecución: Guarda contenido, no diseño ni estilos.
 
 ![](https://ghost.org/images/docs/concepts/mobiledoc.png)
+
+## Páginas
+
+Las páginas en Ghost son un subconjunto de los Posts que excluye su contenido de todos los feeds. Mientras los posts son usados para contenido agrupado, que es generalmente publicado regularmente (posts de un blog, o episodios de un podcast), las páginas sirven para separar contenido estáticamente con contenido independiente como la página de _contact us_ o _acerca de_.
+
+Dentro de Ghost, cualquier post puede ser convertido en una página chequeando la casilla correspondiente para la misma. Dependiendo del tema de diseño escogido, las páginas aparecen en la barra de navegación.
+
+## Tags
+
+en Ghost, los tags son la taxonomía principal a la hora de filtrar y organizar las relaciones entre los diferentes tipos de contenido.
+
+Probablemente la mejor manera de pensar en tags, en este sistema, es haciendo un símil con los _labels_ de Gmail. Los tags son una forma poderosa de hacer taxonomía dinámica que puede ser usada para categorizar contenido, controlar el diseño, y manejar la automatización de la página.
+
+Existen diferentes tipos de tags listados a continuación:
+
+* **Tag regular:** Todos los tags vienen con su propio objeto de datos y pueden tener un título, una descripción, una imagen, y meta data. Los temas de _Ghost Handlebars_ automáticamente generan un archivo de página for cada tag a los que son asignados los posts. Por ejemplo, todos los posts que tengan tag _Noticias_ van a aparecer en _ejemplo.com/tag/noticias/. Igualmente el _sitemap_ se actualiza automáticamente de acuerdo a estos tags.
+* **Tag primario:** Ghost tiene el concepto de *primary_tag*, usado simplemente para referirse al tag más importante de entre la lista de tags.
+* **Tag interno:** los tags que tienen de prefijo el caracter #, también conocido como _hashtag_, son tags que no son mostrados a los usuarios. Es decir, no son públicos y sirven para categorizar posts o páginas sin que los usuarios vean explicitamente la categorización.
+
+![](https://ghost.org/images/docs/concepts/tags.png)
 
 # Seguridad
 
