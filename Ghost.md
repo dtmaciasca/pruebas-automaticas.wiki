@@ -1,5 +1,13 @@
 Ghost es un CMS escrito en Node JS orientado en la simplicidad, performance y utilizando las herramientas que los desarrolladores prefieren.
 
+* [Arquitectura](#arquitectura)
+* [Modelo de datos](#modelo-de-datos)
+    * [Posts](#posts)
+    * [Dynamic cards](#dynamic-cards)
+    * [Almacenamiento de documentos](#almacenamiento-de-documentos)
+* [Seguridad](#seguridad)
+* [Configuración](#configuracion)
+
 # Arquitectura
 
 Ghost es una aplicación web orientada a servicios. En el CORE se encuentra su JSON API, el cual consume un cliente web admin y un cliente web frontend. El admin está escrito utilizando EmberJS framework.  
