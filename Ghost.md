@@ -7,6 +7,9 @@ Ghost es un CMS escrito en Node JS orientado en la simplicidad, performance y ut
         * [Almacenamiento de documentos](#almacenamiento-de-documentos)
     * [Páginas](#páginas)
     * [Tags](#tags)
+    * [Usuarios](#usuarios)
+        * [Archivos de autores](#archivos-de-autores)
+        * [Seguridad de usuarios](#seguridad-de-usuarios)
 * [Seguridad](#seguridad)
 * [Configuración](#configuración)
 
@@ -67,6 +70,26 @@ Existen diferentes tipos de tags listados a continuación:
 * **Tag interno:** los tags que tienen de prefijo el caracter #, también conocido como _hashtag_, son tags que no son mostrados a los usuarios. Es decir, no son públicos y sirven para categorizar posts o páginas sin que los usuarios vean explicitamente la categorización.
 
 ![](https://ghost.org/images/docs/concepts/tags.png)
+
+## Usuarios
+
+Ghost maneja diferentes tipos de usuarios dentro de su sistema. Así, los usuarios _Staff_ tienen acceso al aread de administración con diferentes niveles de permisos.
+
+El sistema maneja los siguientes 5 niveles de _staff_ dentro del sistema:
+
+* **Contributors:** Pueden acceder al sistema y escribir _Posts_, pero no pueden publicar.
+* **Authors:** Pueden crear y publicar nuevos _Posts_ y _Tags_.
+* **Editors:** Pueden invitar otros usuarios, y manejar _authors_ y _contributors_.
+* **Administrators:** Tienen permisos completos para editar todos los datos y configuración.
+* **Owner:** Es un administrador que no puede ser borrado y tiene además acceso a los detalles de cobros (billing).
+
+### Archivos de autores
+
+Al igual que con los _Tags_, el sistema organiza archivos completos de autores para ser consultados independientemente. Esto incluye _Páginas_ y _Posts_ que tienen múltiples contribuyentes. También son agregados automáticamente al _sitemap_ y pueden tener sus propios _RSS feeds_.
+
+### Seguridad de usuarios
+
+Si se corre el módulo de administracion (Ghost admin client) y el front-end en el mismo dominio, hay ciertos vectores de escalamiento de permisos que son inevitables. Ghost considera a los usuarios _Staff_ como _confiables_ (trusted) por defecto. En caso de requerir usuarios que no son confiables, se debe asegurar que el módulo de admin y el front-end corran en dominios diferentes.
 
 # Seguridad
 
