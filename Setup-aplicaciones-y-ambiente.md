@@ -28,4 +28,12 @@ El código fuente se encuentra en un repositorio público en Github. Se puede cl
 https://github.com/TryGhost/Ghost.git
 ~~~~
 
+### Setup e Instalación
+
+Ghost viene con un script de instalación que instala dependencias, inicializa la base de datos, configura los git hooks, inicializa submodulos, y corre un primer build de Admin. Para hacer esto se corre el siguiente comando la primera vez que el programa es instalado:
+
+~~~~
+yarn setup
+~~~~
+
 ## Wikipedia
