@@ -16,4 +16,7 @@ Son paginas editadas directamente desde la aplicación donde los usuarios pueden
 
 # Seguridad
 
+Todo el trafico de la red de la aplicación se realiza a través de HTTPS, lo que hace que se una conexión encriptada. Requiere de los permisos del usuario para poder acceder a algunas funcionalidades, como el uso de los datos, acceso a multimedia y el permiso de las notificaciones. Wikipedia protege los derechos de autor especificando una ficha o resumen del articulo o recurso que se publique. Cuentan con licencias que permiten el uso comercial de los contenidos.
+
 # Configuración
+
