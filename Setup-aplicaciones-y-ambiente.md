@@ -4,7 +4,7 @@ En esta página se muestra el proceso de instalación y pasos necesarios para ha
 
 ## Ghost
 
-A continuación mostramos los pasos necesarios para instalar Ghost directamente desde el código fuente. Esta guía se basa en los pasos de la [guia oficial](https://ghost.org/docs/install/source/).
+A continuación mostramos los pasos necesarios para instalar Ghost directamente desde el código fuente. Esta guía se basa en los pasos de la [guía oficial](https://ghost.org/docs/install/source/).
 
 ### Prerequisitos
 
