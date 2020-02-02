@@ -109,3 +109,15 @@ Ghost cuenta con las siguientes características de seguridad:
 * **Privacidad:** Ghost no guarda información de los usuarios. No es interés de la compañia vender información de sus usuarios o datos a compañias externas. La cantidad de información recolectada por el sistema es personalizable y puede ser activada/desactivada individualmente en cualquier momento.
 
 # Configuración
+
+Para instalaciones locales de Ghost, un archivo de configuración es creado por defecto. Este archivo puede modificar el comportamiento del sistema, y provee un rango variado funciones que pueden sobreescribir ciertos aspectos de la plataforma.
+
+Existen varios parámetros opcionales y tres parámetros requeridos. Estos últimos son _url_ y _database_ que se requiren durante la configuración, y _mail_ que necesita ser configurado una vez Ghost es instalado.
+
+La configuración dentro de Ghost es manejada por _nconf_. Un archivo de configuración debe contener un JSON válido localizado en el root del programa. Cualquier cambio en este archivo requiere que Ghost sea inicializado nuevamente (_ghost restart_).
+
+Ya que Ghost está hecho en Node.js, y este tiene el concepto de _ambientes_, el sistema soporta tener hasta dos ambientes diferentes: *development* y *production*. Todas las publicaciones corren en modo _production_, mientras que el modo _development_ puede ser usar para probar y construir localmente nueva funcionalidad. Los archivos de configuración reflejan el tipo de ambiente que se usa. Así, se tienen dos tipos de archivos de configuración:
+
+* config.development.json
+* config.production.json
+
