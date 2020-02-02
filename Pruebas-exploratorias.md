@@ -1,5 +1,3 @@
-# Pruebas exploratorias
-
 Se hicieron pruebas exploratorias de Ghost (Web) y de Wikipedia (Móvil). Los detalles se encuentran en los siguientes links:
 
 * [Ghost (Web)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias-(Ghost))
