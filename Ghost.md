@@ -40,4 +40,19 @@ Internamente Ghost guarda los posts como [Mobiledoc](https://github.com/bustle/m
 
 # Seguridad
 
+Ghost esta comprometido con brindar una experiencia segura. Por eso el sistema utiliza todas las técnicas modernas y las mejores prácticas en sus procesos. 
+
+Ghost cuenta con las siguientes características de seguridad:
+
+* **Automatic SSL:** El CLI de Ghost configura automáticamente los certificados SSL en toda instalación nueva.
+* **Permisos estandarizados:** Ghost-CLI no corre como _root_ y configura todos los permisos para los directorios del servidor de acuerdo a los standares OWASP.
+* **Protección contra fuerza bruta:** Login de usuarios estan limitados a ingresar mal la contraseña hasta 5 veces por hora por dirección IP.
+* **Validación de datos y serialización: Ghost ejerce serialización y validación de todos los datos que van a la base de datos. Igualmente tiene protección automática de todos los archivos subidos a la plataforma.
+* **Tokens codificados:** Todos los tokens de autenticación de usuario están protegidos por codificación base64 con _secreto_ del lado de servidos. Todos los tokens sirven una sola vez y siempre expiran.
+* **Password hashing:** Ghost permite autenticación siguiente los standares OWASP con todos los passwords siendo encriptados (hashing and salted) usando _bcrypt_.
+* **SQLi prevention:** Ghost utiliza _Bookshelf ORM + Knex query builder_ y no permite generar ninguna inyeccióin de código SQL. Ghost no tiene interpolación de variables directamente en strings SQL.
+* **XSS prevention:** Ghost usa strings seguros con caracteres de escape en todo lugar para evitar problemas de interpretación, especialmente en todos los _Handlebars helpers_ usados en los temas de diseño personalizado.
+* **Manejo de dependencias:** Todas las dependencias son continuamente escaneadas con _NSP_ para asegurar la integridad de las mismas.
+* **Privacidad:** Ghost no guarda información de los usuarios. No es interés de la compañia vender información de sus usuarios o datos a compañias externas. La cantidad de información recolectada por el sistema es personalizable y puede ser activada/desactivada individualmente en cualquier momento.
+
 # Configuración
