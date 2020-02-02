@@ -17,7 +17,7 @@ A continuación mostramos los pasos necesarios para instalar Ghost directamente 
 * grunt-cli
 * ember-cli bower
 
-Los últimos tres paquetes se pueden instalar directamente de Yarn utilizando el siguiente comando:
+Los últimos tres paquetes se pueden instalar directamente con Yarn utilizando el siguiente comando:
 
 ~~~~
 yarn global add knex-migrator grunt-cli ember-cli bower
