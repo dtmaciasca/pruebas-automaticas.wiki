@@ -8,7 +8,7 @@ A continuación mostramos los pasos necesarios para instalar Ghost directamente 
 
 ### Prerequisitos
 
-* Node.js
+* Node.js (Versión 12.10.0)
 * Yarn
 * knex-migrator
 * grunt-cli
