@@ -1,15 +1,13 @@
-# Setup aplicaciones y ambiente
-
 En esta página se muestra el proceso de instalación y pasos necesarios para hacer correr las dos aplicaciones estudiadas.
 
 * [Ghost](#ghost)
 * [Wikipedia](#wikipedia)
 
-## Ghost
+# Ghost
 
 A continuación mostramos los pasos necesarios para instalar Ghost directamente desde el código fuente. Esta guía se basa en los pasos de la [guía oficial](https://ghost.org/docs/install/source/).
 
-### Prerequisitos
+## Prerequisitos
 
 * Node.js (Versión 12.10.0)
 * Yarn
@@ -23,7 +21,7 @@ Los últimos tres paquetes se pueden instalar directamente con Yarn utilizando e
 yarn global add knex-migrator grunt-cli ember-cli bower
 ~~~~
 
-### Código fuente
+## Código fuente
 
 El código fuente se encuentra en un repositorio público en Github. Se puede clonar del siguiente link.
 
@@ -31,7 +29,7 @@ El código fuente se encuentra en un repositorio público en Github. Se puede cl
 https://github.com/TryGhost/Ghost.git
 ~~~~
 
-### Setup e Instalación
+## Setup e Instalación
 
 Ghost viene con un script de instalación que instala dependencias, inicializa la base de datos, configura los git hooks, inicializa submodulos, y corre un primer build de Admin. Para hacer esto se corre el siguiente comando la primera vez que el programa es instalado:
 
@@ -39,7 +37,7 @@ Ghost viene con un script de instalación que instala dependencias, inicializa l
 yarn setup
 ~~~~
 
-### Correr Ghost
+## Correr Ghost
 
 Para inicializar Ghost en modo Development, se corre el siguiente comando. Esto deja corriendo el programa en la siguiente dirección http://localhost:2368/.
 
@@ -49,7 +47,7 @@ grunt dev
 
 _Nota: Para acceder al administrador de Ghost, se debe navegar a la siguiente dirección: http://localhost:2368/ghost_
 
-### Correr pruebas de servidor
+## Correr pruebas de servidor
 
 ~~~~
 grunt test-all
@@ -71,7 +69,7 @@ grunt lint
 # Make sure your code doesn't suck
 ~~~~
 
-### Correr pruebas de cliente
+## Correr pruebas de cliente
 
 ~~~~
 ember test
@@ -93,4 +91,4 @@ ember test -s -f 'Acceptance: Settings - General' --launch=chrome
 # Only using Chrome to keep resource usage minimal
 ~~~~
 
-## Wikipedia
+# Wikipedia
