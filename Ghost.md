@@ -1,8 +1,6 @@
-# Ghost
-
 Ghost es un CMS escrito en Node JS orientado en la simplicidad, performance y utilizando las herramientas que los desarrolladores prefieren.
 
-## Arquitectura
+# Arquitectura
 
 Ghost es una aplicación web orientada a servicios. En el CORE se encuentra su JSON API, el cual consume un cliente web admin y un cliente web frontend. El admin está escrito utilizando EmberJS framework.  
 
@@ -12,9 +10,9 @@ Ghost se caracteriza por ser headless y por lo tanto es agnostico a su front end
 
 ![Architecture](https://ghost.org/images/docs/concepts/ghost-architecture.png)
 
-## Modelo de datos
+# Modelo de datos
 
-### Posts
+## Posts
 
 Los posts son el principal tipo de entrada en Ghost, y generalmente representan la mayoría de datos guardados.
 
@@ -24,13 +22,13 @@ Estos posts se crean desde el panel de administrador ./ghost usando el editor po
 
 ![](https://ghost.org/images/docs/concepts/editor.png)
 
-### Dynamic cards
+## Dynamic cards
 
 Ghost permite agregar otro tipo de contenido más allá de texto: Audio, video, gráficas, datos, elementos interactivos. Estos contenidos se pueden agregar por medio de objetos llamados _Cards_.
 
 ![](https://ghost.org/images/docs/concepts/cards.png)
 
-### Almacenamiento de documentos
+## Almacenamiento de documentos
 
 Internamente Ghost guarda los posts como [Mobiledoc](https://github.com/bustle/mobiledoc-kit/blob/master/MOBILEDOC.md). Este formato tiene varios beneficios como:
 
@@ -40,6 +38,6 @@ Internamente Ghost guarda los posts como [Mobiledoc](https://github.com/bustle/m
 
 ![](https://ghost.org/images/docs/concepts/mobiledoc.png)
 
-## Seguridad
+# Seguridad
 
-## Configuración
+# Configuración
