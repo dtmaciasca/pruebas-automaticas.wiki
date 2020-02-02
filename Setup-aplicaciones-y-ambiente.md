@@ -47,6 +47,8 @@ Para inicializar Ghost en modo Development, se corre el siguiente comando. Esto 
 grunt dev
 ~~~~
 
+_Nota: Para acceder al administrador de Ghost, se debe navegar a la siguiente dirección: http://localhost:2368/ghost_
+
 ### Correr pruebas de servidor
 
 ~~~~
