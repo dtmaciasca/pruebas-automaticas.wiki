@@ -1,5 +1,9 @@
 Wikipedia es una enciclopedia libre de varios idiomas y que se puede editar de manera colaborativa donde han redactado más de 2000 millones de artículos. La enciclopedia tiene una aplicación para iPhone y Android, gracias a esta muchas personas pueden consultar contenidos enciclopédicos, definiciones, ver imágenes y conseguir ayuda para trabajos, tareas o simplemente por ocio.
 
+* [Arquitectura](#arquitectura)
+* [Modelo de datos](#modelo-de-datos)
+* [Seguridad](#seguridad)
+
 # Arquitectura
 
 Wikipedia se ejecuta sobre el software libre MediaWiki, el que esta desarrollado en PHP. Este se aloja en un cluster, donde los servidores esta situados en los varios lugares del mundo como Florida, Ámsterdam y Corea.
