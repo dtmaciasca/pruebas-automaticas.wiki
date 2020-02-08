@@ -4,6 +4,8 @@ Wikipedia es una es una enciclopedia libre de varios idiomas y que se puede edit
 
 Link de la aplicación en Google Play Store: https://play.google.com/store/apps/details?id=org.wikipedia&hl=es_CO 
 
+![](https://www.lucidchart.com/publicSegments/view/28e5268a-316b-4edf-bbb8-4f0ee15aff41/image.png)
+
 # Contexto de ejecución 
 
 ## Presupuesto de pruebas: 
