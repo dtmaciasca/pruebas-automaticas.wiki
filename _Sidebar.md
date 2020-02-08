@@ -7,3 +7,4 @@
     1. [Pruebas exploratorias](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias)
         1. [Ghost](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias-(Ghost))
         1. [Wikipedia](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias-(Wikipedia))
+    1. [Estrategia de pruebas](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas)
