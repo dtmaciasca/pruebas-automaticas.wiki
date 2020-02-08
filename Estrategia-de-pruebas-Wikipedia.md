@@ -8,23 +8,14 @@ Link de la aplicación en Google Play Store: https://play.google.com/store/apps/
 
 # Contexto de ejecución 
 
-## Presupuesto de pruebas: 
-
 ## Tiempo disponible para pruebas: 
 
 * 8 horas semanales de 2 personas. 
 
-## Herramientas a usar: 
-
-* ADB  
-
-* Google Play Developers Console 
-
 ## Recursos del proyecto: 
 
-* 4 máquinas virtuales Ubuntu 
-
-* 4 personas con disponibilidad de 8 horas semanales. 
+* Maquina local windows y Mac
+* Emulador Android Studio 
  
 # Objetivos del proceso de pruebas.  
 
