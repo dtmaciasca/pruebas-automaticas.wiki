@@ -1,1 +1,2 @@
-# Estrategia de pruebas
+* [Ghost (Web)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias-(Ghost))
+* [Wikipedia (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias-(Wikipedia))
