@@ -10,3 +10,4 @@
     1. [Estrategia de pruebas](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas)
         1. [Ghost](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas-Ghost)
         1. [Wikipedia](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas-Wikipedia)
+    1. [Arquitectura](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Arquitectura)
