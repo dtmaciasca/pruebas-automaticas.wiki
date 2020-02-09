@@ -15,11 +15,12 @@ Link de la aplicación en Google Play Store: https://play.google.com/store/apps/
 ## Recursos del proyecto: 
 
 * Maquina local windows y Mac
-* Emulador Android Studio 
+* Emulador Android Studio 8  Foldable API 29
+* Emulador Android Studio Pixel 2 API 29
  
 # Objetivos del proceso de pruebas.  
 
-Como se va a trabajar con la aplicación de Android, el enfoque va a ser solo para las pruebas funcionales, van a ser pruebas exploratorias para ver cómo se comporta la aplicación con el usuario.  
+Se realizaron pruebas exploratorias a las versión estable, se realizaron en dos dispositivos del emulador. Se probaron todas la funcionalidades que la aplicación ofrece, esta se realizaron de manera manual y no hubo ningun error en las pruebas.
 
 # Funcionalidades a probar 
 
