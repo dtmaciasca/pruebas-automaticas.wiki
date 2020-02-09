@@ -41,5 +41,7 @@ Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores d
 # Tipos y niveles de pruebas 
 
 **Nivel de prueba:** Pruebas de aceptación 
+**Tipo de prueba:** Pruebas exploratorias
 
-**Tipo de prueba:** Pruebas exploratorias 
+**Nivel de prueba:** Pruebas de unidad 
+**Tipo de prueba:** Pruebas unitarias
