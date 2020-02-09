@@ -14,7 +14,7 @@ Ghost es un CMS escrito en Node JS orientado en la simplicidad, performance y ut
 
 ## Recursos del proyecto: 
 
-* Maquina local windows y Mac
+* Máquina local windows y Mac
 * Código fuente
 * Base de datos
  
