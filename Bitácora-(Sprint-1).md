@@ -64,3 +64,37 @@ El grupo se reunió para dividir tareas y comentar los resultados de la investig
 ## Conclusiones
 
 El equipo decidió entonces usar Ghost (Web) y Wikipedia (Móvil) principalmente por los problemas de instalación que se tuvieron con Habitica.
+
+# Febrero 8, 2020
+
+El grupo se reunió con el profesor Mario Linares por medio de Zoom en la que se discutió la idea que se tenía de la arquitectura general del proyecto y los avances que se habían logrado hasta el momento. Se realizaron, entre otras, las siguientes preguntas:
+
+* **¿El programa debe tener interfáz gráfica (web, por ejemplo)?** 
+
+Aunque no es completamente necesario, ya que la herramienta puede ser desarrollada para correr sin interfáz gráfica, sí aconsejó que se hiciera interfáz web por el nivel de esfuerzo que implica tener un grupo de cuatro personas.
+
+* **¿La tecnología escogida es de libre elección?** 
+
+Sí. El grupo es libre de escoger la tecnología que considere apropiada.
+
+* **¿Qué tan genérico/específico debe ser la herramienta creada?**
+
+La herramienta no se va a hacer genérica. Todas las pruebas están enfocadas a las tres herramientas escogidas para probar.
+
+* **Tenemos el código fuente de Ghost, y éste tiene pruebas unitarias. ¿Las podemos utilizar?**
+
+Entre los objetivos del proyecto del curso no está el de hacer pruebas unitarias. Sin embargo, si logramos integrar estas pruebas al proyecto el profesor nos recompensará con un bono sobre la nota final.
+
+* **¿La herramienta debe ser montada en la nube?**
+
+El grupo es libre para elegir sobre qué infraestructura va a correr la herramienta.
+
+* **¿Cómo accederiamos a las aplicaciónes?**
+
+Se puede definir el acceso a la aplicación de diferentes maneras. Para la web, se puede correr localmente y ejecutar las pruebas sobre la misma o se puede desplegar en algún servidor y usar la URL para probar.
+
+En cuanto a las aplicaciónes móviles, estas pueden ser probadas por medio de emuladores corriendo las respectivas APK, o se pueden ejecutar con un dispositivo nativo conectado por cable a la máquina donde está alojada la herramienta.
+
+* **¿Vamos a tener varias versiones de las aplicaciones?**
+
+Sí. Las pruebas de regresión ha de hacerse con diferentes pruebas de las aplicaciónes. Por ejemplo, la versión beta de wikipedia contra la versión estable de la misma.
