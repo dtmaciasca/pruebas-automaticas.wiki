@@ -1,3 +1,7 @@
-#Contexto
+# Contexto
 
 ![](https://www.lucidchart.com/publicSegments/view/6570fd2f-e041-4c5c-b9dc-4744b3e18b1d/image.png)
+
+# Desarrollo
+
+![](https://www.lucidchart.com/publicSegments/view/20c19243-8d00-403e-9d07-a060e0a8b94e/image.png)
