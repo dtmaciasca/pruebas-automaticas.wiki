@@ -101,7 +101,7 @@ Sí. Las pruebas de regresión ha de hacerse con diferentes pruebas de las aplic
 
 * **¿Qué tan conveniente es correr las pruebas de forma paralela?**
 
-No hay restricción de correr las pruebas en paralela. Sin embargo, se aconseja correrlas de manera secuencial ya que esto podría afectar el rendimiento (y por lo tanto los resultados) de las mismas.
+No hay restricción de correr las pruebas en paralelo o no. Sin embargo, se aconseja correrlas de manera secuencial ya que esto podría afectar el rendimiento (y por lo tanto los resultados) de las mismas.
 
 * **¿Qué recomendaciones nos dá para desarrollar la herramienta?**
 
