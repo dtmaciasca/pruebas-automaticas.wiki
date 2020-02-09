@@ -98,3 +98,11 @@ En cuanto a las aplicaciónes móviles, estas pueden ser probadas por medio de e
 * **¿Vamos a tener varias versiones de las aplicaciones?**
 
 Sí. Las pruebas de regresión ha de hacerse con diferentes pruebas de las aplicaciónes. Por ejemplo, la versión beta de wikipedia contra la versión estable de la misma.
+
+* **¿Qué tan conveniente es correr las pruebas de forma paralela?**
+
+No hay restricción de correr las pruebas en paralela. Sin embargo, se aconseja correrlas de manera secuencial ya que esto podría afectar el rendimiento (y por lo tanto los resultados) de las mismas.
+
+* **¿Qué recomendaciones nos dá para desarrollar la herramienta?**
+
+El profesor recomienda usar colas de mensajes para la repartición de las tareas. Estas colas pueden ser generales para la herramienta o específicas por cada uno de los tipos de prueba.
