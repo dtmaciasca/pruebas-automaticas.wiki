@@ -38,10 +38,9 @@ Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores d
 * Creación de _tags_ (Regular, Primario, e interno)
 * Modificación y visualización de _páginas_ y _posts_ con nuevos _tags_
 
-# Tipos y niveles de pruebas 
+# Tipos y niveles de pruebas
 
-**Nivel de prueba:** Pruebas de aceptación 
-**Tipo de prueba:** Pruebas exploratorias
-
-**Nivel de prueba:** Pruebas de unidad 
-**Tipo de prueba:** Pruebas unitarias
+| Nivel de prueba  | Tipo de prueba  |
+|---|---|
+| Pruebas de aceptación   | Pruebas exploratorias  |
+| Pruebas de unidad  | Pruebas unitarias  |
