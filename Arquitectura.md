@@ -8,4 +8,4 @@
 
 # Diagrama Componente conector
 
-![](https://www.lucidchart.com/publicSegments/view/ddb61a0f-ddf7-4bcf-9ea9-847ef6ee1051/image.png)
+![](https://www.lucidchart.com/publicSegments/view/2a8bc872-b2d9-4442-ab9c-66a1f430e9ec/image.png)
