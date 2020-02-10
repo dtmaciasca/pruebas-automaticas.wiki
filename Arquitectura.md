@@ -6,7 +6,9 @@ En el siguiente diagrama podemos evidenciar que se divide en tres partes: el cli
 
 # Diagrama de Desarrollo
 
-![](https://www.lucidchart.com/publicSegments/view/20c19243-8d00-403e-9d07-a060e0a8b94e/image.png)
+Para el diagrama de desarrollo, se tiene un Dashboard el cual es la primera capa con la que el usuario va a interactuar. Esta capa se comunica con el Orchestrator, que como ya se mencionó anteriormente será implementado en Jenkins, y con un generador de data el cual es una capa con el que se va a dar el insumo para trabajar las pruebas (datos). Se va a utilizar Pipelines en donde se integraran los proveedores de tests y se automatizaran las pruebas. Los Pipelines serán imágenes de docker con la información necesaria para la generación de scripts de las pruebas. Finalmente, se compilaran los resultados para procesar la imagen de cómo se quieren mostrar los reportes en el Dashboard.
+
+![](https://www.lucidchart.com/publicSegments/view/5965351f-32b6-462b-ae9f-f9bccc368ac9/image.png)
 
 # Diagrama Componente conector
 
