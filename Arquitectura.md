@@ -5,3 +5,7 @@
 # Desarrollo
 
 ![](https://www.lucidchart.com/publicSegments/view/20c19243-8d00-403e-9d07-a060e0a8b94e/image.png)
+
+# Componente conector
+
+![](https://www.lucidchart.com/publicSegments/view/ddb61a0f-ddf7-4bcf-9ea9-847ef6ee1051/image.png)
