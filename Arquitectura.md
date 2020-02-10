@@ -9,3 +9,7 @@
 # Diagrama Componente conector
 
 ![](https://www.lucidchart.com/publicSegments/view/2a8bc872-b2d9-4442-ab9c-66a1f430e9ec/image.png)
+
+# Diagrama de Despliegue
+
+![](https://www.lucidchart.com/publicSegments/view/2c8a7fd2-0a9d-402c-a106-04a35bc845a8/image.png)
