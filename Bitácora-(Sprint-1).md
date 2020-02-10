@@ -106,3 +106,16 @@ No hay restricción de correr las pruebas en paralelo o no. Sin embargo, se acon
 * **¿Qué recomendaciones nos dá para desarrollar la herramienta?**
 
 El profesor recomienda usar colas de mensajes para la repartición de las tareas. Estas colas pueden ser generales para la herramienta o específicas por cada uno de los tipos de prueba.
+
+Además, nos recomendó tener en cuenta que vamos a tener un conjunto de dispositivos por probar, por lo que pensaramos en una matriz de pruebas.
+
+# Febrero 9, 2020
+
+El grupo se reunió por Zoom para definir los detalles de la propuesta final y para repartirnos tareas. De esta manera, logramos crear los diferentes diagramas y puntos de vista entre todos. Estos diagramas son:
+
+* Diagrama de Contexto
+* Diagrama de Desarrollo
+* Diagrama Componente Contector
+* Diagrama de Despliegue
+
+Por último se asignaron responsabilidades, y se comentaron los avances hechos en la estrategia de pruebas tanto para Wikipedia como para Ghost.
