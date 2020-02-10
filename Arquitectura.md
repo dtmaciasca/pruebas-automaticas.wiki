@@ -13,3 +13,5 @@
 # Diagrama de Despliegue
 
 ![](https://www.lucidchart.com/publicSegments/view/2c8a7fd2-0a9d-402c-a106-04a35bc845a8/image.png)
+
+Nuestro Jenkins, así como el dashboard, estarían montados sobre la nube de Amazon (AWS) donde correría en una instancia ec2 al que le adicionamos un EBS. Amazon provee de fábrica una instancia Jenkins con autoescalamiento configurado. Creemos que este autoescalado podría ser útil en caso de hacer pruebas en paralelo, sin afectar el rendimiento de los sistemas probados y, por lo tanto, las pruebas.
