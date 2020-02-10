@@ -12,10 +12,12 @@ Para el diagrama de desarrollo, se tiene un Dashboard el cual es la primera capa
 
 # Diagrama Componente conector
 
+El punto de entrada al sistema sería el dashboard desarrollado/configurado como plugin en nuestra instancia de Jenkins. Está tendría una conexión con el core de Jenkins que serviría como un orquestador que configuraríamos con diferentes _pipelines_ que llamarían a los tres servicios disponibles: E2E testing (headless y headful), Random tests, y Behavior Driven Tests. Estos servicios llamarían finalmente a los proveedores que son, en última instancia, los que corren las pruebas. Un ejemplo de esto sería Protractor como proveedor de E2E tests. A su vez, este estaría conectado a un _Data Generator_ que a su vez tendría su propio proveedor.
+
 ![](https://www.lucidchart.com/publicSegments/view/2a8bc872-b2d9-4442-ab9c-66a1f430e9ec/image.png)
 
 # Diagrama de Despliegue
 
-![](https://www.lucidchart.com/publicSegments/view/2c8a7fd2-0a9d-402c-a106-04a35bc845a8/image.png)
-
 Nuestro Jenkins, así como el dashboard, estarían montados sobre la nube de Amazon (AWS) donde correría en una instancia ec2 al que le adicionamos un EBS. Amazon provee de fábrica una instancia Jenkins con autoescalamiento configurado. Creemos que este autoescalado podría ser útil en caso de hacer pruebas en paralelo, sin afectar el rendimiento de los sistemas probados y, por lo tanto, las pruebas.
+
+![](https://www.lucidchart.com/publicSegments/view/2c8a7fd2-0a9d-402c-a106-04a35bc845a8/image.png)
