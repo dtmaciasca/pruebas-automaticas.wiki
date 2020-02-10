@@ -1,5 +1,7 @@
 # Diagrama de Contexto
 
+En el siguiente diagrama podemos evidenciar que se divide en tres partes: el cliente, el dashboard y el Orchestrator. El cliente, es el usuario que va a interactuar directamente con el dashboard para el uso de las pruebas automatizadas. El Dahsboard es la interfaz donde se pueden ejecutar los test y donde se mostrara el resultado generado por Jenkins. Se está validando si se va a personalizar la interfaz propuesta por Jenkins o si se realiza un desarrollo a la medida consumiendo la api de Jenkins. El Orchestrator va a ejecutar las pruebas automatizadas por una serie de instrucciones que se van a configurar para cada tipo de prueba. Adicionalmente, Jenkins tiene una base de datos incorporada, es donde va almacenar toda la información del sistema. 
+
 ![](https://www.lucidchart.com/publicSegments/view/6570fd2f-e041-4c5c-b9dc-4744b3e18b1d/image.png)
 
 # Diagrama de Desarrollo
