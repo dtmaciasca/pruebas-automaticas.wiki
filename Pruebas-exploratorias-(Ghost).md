@@ -25,6 +25,7 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
     * [Inyección de código](#inyección-de-código)
     * [Integraciones](#integraciones)
     * [Labs](#labs)
+    * [Configuración personal](#configuración-personal)
 
 ### Login
 Al dirigirnos por primera vez al panel de administración o al tener la sesión expirada(./ghost).
@@ -153,3 +154,9 @@ Todos aquellos elementos extras (que no son texto) son configurados aquí: Video
 Esta sección permite probar funcionalidad que está todavía en beta.
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Labs.png)
+
+### Configuración personal
+
+Al darle click al usuario, en la parte de abajo del panel de administración se puede acceder a links y páginas de configuración propios del usuario activo.
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/personal.png" width="500">
