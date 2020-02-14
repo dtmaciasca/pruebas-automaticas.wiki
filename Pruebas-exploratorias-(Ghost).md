@@ -11,6 +11,12 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
 
 ## Navegabilidad
 
+* [Login](#login)
+* [Panel de administración](#panel-de-administración)
+* [Sección Manage](#sección-manage)
+    * [Posts](#posts)
+    * [Páginas](#páginas)
+
 ### Login
 Al dirigirnos por primera vez al panel de administración o al tener la sesión expirada(./ghost).
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Login.png" width="500">
@@ -33,7 +39,7 @@ Los posts permiten crear artículos que se van apilando en las diferentes págin
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Posts.png)
 
-**Edit post**
+**Editar post**
 
 Al dar click en uno de los posts, se puede editar el contenido y los metadatos del mismo.
 
@@ -45,8 +51,26 @@ Al dar click en status se despliega el siguiente menú.
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Post%20status.png" width="500">
 
-**New Post**
+**Post Nuevo**
 
 Desde la página principal de posts, también se pueden crear nuevos posts en el botón de "New Post".
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/New%20Post.png)
+
+### Páginas
+
+Las páginas permiten crear nuevos vínculos que pueden luego ser enlazados al menú de navegación.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Pages.png)
+
+**Editar página**
+
+Al dar click en una de las páginas, se puede editar el contenido y los metadatos de la misma.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Edit%20page.png)
+
+**Página nueva**
+
+Desde la entrada principal de páginas, también se pueden crear nuevas páginas en el botón de "New Page".
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/New%20Page.png)
