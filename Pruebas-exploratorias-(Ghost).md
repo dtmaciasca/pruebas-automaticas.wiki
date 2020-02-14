@@ -15,4 +15,9 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
 Al dirigirnos por primera vez al panel de administración o al tener la sesión expirada(./ghost).
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Login.png)
 
+### Panel de administración
+El panel de administración se divide en tres partes: Búsqueda y vista previa, Manage, y configuración.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Panel%20admin.png)
+
 
