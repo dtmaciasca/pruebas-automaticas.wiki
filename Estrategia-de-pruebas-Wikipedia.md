@@ -46,6 +46,8 @@ Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores d
 
 * Sincronizar dispositivos
 
+* Navegar listas
+
 # Funcionalidades CORE
 
 * Búsqueda de artículos 
