@@ -6,16 +6,16 @@ También se probó el cliente del usuario usando Chrome en un MacOS Catalina. A 
 
 Video Usuario: https://youtu.be/Rg1cxA_7IXA
 
-## Interacción con la aplicación
+# Interacción con la aplicación
 En esta sección observaremos la navegabilidad de la aplicación y las funciones a las que un usuario accede. Primero se presentará un mapeo de esta y luego pantallazos específicos de la aplicación.
 
-### Navegabilidad
+## Navegabilidad
 
 ### Login
 Al dirigirnos por primera vez al panel de administración o al tener la sesión expirada(./ghost).
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Login.png)
 
-### Panel de administración
+## Panel de administración
 El panel de administración se divide en tres partes: 
 
 1. Búsqueda y vista previa
@@ -24,4 +24,17 @@ El panel de administración se divide en tres partes:
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Panel%20admin.png)
 
+## Sección Manage
+Esta sección hace el manejo de todos los tipos de objetos que maneja el programa.
 
+### Posts
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Posts.png)
+
+**Edit post**
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Edit%20Post.png)
+
+**Post status**
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Post%20status.png)
+
+**New Post**
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/New%20Post.png)
