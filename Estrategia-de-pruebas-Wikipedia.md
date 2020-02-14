@@ -46,6 +46,14 @@ Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores d
 
 * Login 
 
+# Funcionalidades CORE
+
+* Búsqueda de artículos 
+
+* Creación de artículos 
+
+* Modificación de artículos 
+
 # Tipos y niveles de pruebas 
 
 **Nivel de prueba:** Pruebas de aceptación 
