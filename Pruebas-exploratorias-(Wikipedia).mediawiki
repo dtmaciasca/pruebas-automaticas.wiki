@@ -9,7 +9,7 @@ Pruebas que se realizaron en otro tamaño de pantalla con el tema Sepia
 
 ## Interacción con la aplicación
 ### Inicio
-![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio.png?raw=true)<!-- .element height="50%" width="50%" -->
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio.png?raw=true)
 ![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio%20lenguaje.png?raw=true)
 ![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio%20lenguaje%20select.png?raw=true)
 ![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/incio%20next%20x%204.png?raw=true)
