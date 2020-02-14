@@ -17,6 +17,7 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
     * [Posts](#posts)
     * [Páginas](#páginas)
     * [Tags](#tags)
+    * [Staff](#staff)
 
 ### Login
 Al dirigirnos por primera vez al panel de administración o al tener la sesión expirada(./ghost).
@@ -93,3 +94,21 @@ Al dar click en uno de los tags, se puede editar el contenido y los metadatos de
 Desde la entrada principal de tags, también se pueden crear nuevos tags en el botón de "New Tag".
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/New%20tag.png)
+
+### Staff
+
+Staff es la manera en que ghost llama a los usuarios.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Staff.png)
+
+**Editar usuario**
+
+Al dar click en uno de los usuarios, se puede editar la información del mismo.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Edit%20user.png)
+
+**Invitar personas**
+
+Se pueden agregar usuarios por medio del botón de "invite people". Se usa el correo como identificador único.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Invite%20people.png)
