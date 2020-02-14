@@ -28,8 +28,6 @@ Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores d
 
 * Búsqueda de artículos 
 
-* Creación de artículos 
-
 * Modificación de artículos 
 
 * Compartir un articulo 
@@ -49,8 +47,6 @@ Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores d
 # Funcionalidades CORE
 
 * Búsqueda de artículos 
-
-* Creación de artículos 
 
 * Modificación de artículos 
 
