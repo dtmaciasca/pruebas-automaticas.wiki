@@ -29,9 +29,13 @@ Esta sección hace el manejo de todos los tipos de objetos que maneja el program
 
 ### Posts
 
+Los posts permiten crear artículos que se van apilando en las diferentes páginas por orden cronológico.
+
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Posts.png)
 
 **Edit post**
+
+Al dar click en uno de los posts, se puede editar el contenido y los metadatos del mismo.
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Edit%20Post.png)
 
@@ -42,5 +46,7 @@ Al dar click en status se despliega el siguiente menú.
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Post%20status.png" width="500">
 
 **New Post**
+
+Desde la página principal de posts, también se pueden crear nuevos posts en el botón de "New Post".
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/New%20Post.png)
