@@ -16,6 +16,7 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
 * [Sección Manage](#sección-manage)
     * [Posts](#posts)
     * [Páginas](#páginas)
+    * [Tags](#tags)
 
 ### Login
 Al dirigirnos por primera vez al panel de administración o al tener la sesión expirada(./ghost).
@@ -74,3 +75,21 @@ Al dar click en una de las páginas, se puede editar el contenido y los metadato
 Desde la entrada principal de páginas, también se pueden crear nuevas páginas en el botón de "New Page".
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/New%20Page.png)
+
+### Tags
+
+Los tags permiten filtrar posts y páginas con textos de metadata. Estos tags pueden ser privados, o públicos.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Tags.png)
+
+**Editar página**
+
+Al dar click en uno de los tags, se puede editar el contenido y los metadatos del mismo.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Edit%20tag.png)
+
+**Tag nuevo**
+
+Desde la entrada principal de tags, también se pueden crear nuevos tags en el botón de "New Tag".
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/New%20tag.png)
