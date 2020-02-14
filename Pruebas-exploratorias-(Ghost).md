@@ -159,4 +159,4 @@ Esta sección permite probar funcionalidad que está todavía en beta.
 
 Al darle click al usuario, en la parte de abajo del panel de administración se puede acceder a links y páginas de configuración propios del usuario activo.
 
-<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/personal.png" width="500">
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/personal.png" width="300">
