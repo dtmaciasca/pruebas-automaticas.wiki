@@ -16,7 +16,11 @@ Al dirigirnos por primera vez al panel de administración o al tener la sesión 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Login.png)
 
 ### Panel de administración
-El panel de administración se divide en tres partes: Búsqueda y vista previa, Manage, y configuración.
+El panel de administración se divide en tres partes: 
+
+1. Búsqueda y vista previa
+1. Manage
+1. Configuración.
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Panel%20admin.png)
 
