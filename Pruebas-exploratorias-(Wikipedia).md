@@ -6,9 +6,10 @@ Pruebas que se realizaron en otro tamaño de pantalla con el tema Sepia
 ![](https://www.lucidchart.com/publicSegments/view/4e510ca2-4c16-4b1c-b801-d1da2ca0c3d0/image.png)
 
 **Video**: https://www.youtube.com/watch?v=rZPtqHAGsUk&feature=youtu.be
-## Interacción
+
+## Interacción con la aplicación
 ### Inicio
-![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio.png?raw=true)<!-- .element height="50%" width="50%" -->
 ![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio%20lenguaje.png?raw=true)
 ![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio%20lenguaje%20select.png?raw=true)
 ![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/incio%20next%20x%204.png?raw=true)
