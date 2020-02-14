@@ -34,7 +34,7 @@ Esta sección hace el manejo de todos los tipos de objetos que maneja el program
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Edit%20Post.png)
 
 **Post status**
-![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Post%20status.png)
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Post%20status.png" width="40%">
 
 **New Post**
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/New%20Post.png)
