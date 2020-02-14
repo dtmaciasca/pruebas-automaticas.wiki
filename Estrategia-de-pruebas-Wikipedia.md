@@ -48,11 +48,21 @@ Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores d
 
 * Navegar listas
 
+* Recibir y ver notificaciones.
+
+* Indice. 
+
+* Búsqueda de palabras en el articulo
+
+* Cambiar idioma
+
 # Funcionalidades CORE
 
 * Búsqueda de artículos 
 
 * Modificación de artículos 
+
+* Cambiar idioma
 
 # Tipos y niveles de pruebas 
 
