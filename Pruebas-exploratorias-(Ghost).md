@@ -13,6 +13,6 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
 
 ### Login
 Al dirigirnos por primera vez al panel de administración o al tener la sesión expirada(./ghost).
-![](https://sn3301files.storage.live.com/y4p0tYjtlHakmFb4v651Ba0C1Jk73tmyxTNjAyT6sLQevyxecIRWftavjlntr__m92ncZRA0mMN7yKyQH9l5p0UmzlewIUfPDAKU2AzyzEGwAqDYmTe30jh6LlSSD-L-pg-tL5n-X6sZgmpcsgLwA4LUTTThAtV6LyZp9BSJDZjIS20kG46mpLXmWgJgpwpEeLqA9MTWOln44kTGY3tb3PrFTeCY_lI3R8zzHokPU6PSjU/Login.png?psid=1&width=355&height=211)
+![](https://1drv.ms/u/s!AmnPq35DLxMslXXPaJm-He094EDL)
 
 
