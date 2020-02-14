@@ -6,3 +6,46 @@ Pruebas que se realizaron en otro tamaño de pantalla con el tema Sepia
 ![](https://www.lucidchart.com/publicSegments/view/4e510ca2-4c16-4b1c-b801-d1da2ca0c3d0/image.png)
 
 **Video**: https://www.youtube.com/watch?v=rZPtqHAGsUk&feature=youtu.be
+## Interacción
+### Inicio
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio%20lenguaje.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio%20lenguaje%20select.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/incio%20next%20x%204.png?raw=true)
+### Feed inicial
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/get%20started.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/noticia.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/seleccion%20noticia.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/seleccion%20articulo.png?raw=true)
+### Búsqueda
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/busqueda.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/busqueda%20escrita.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/busqueda%20select.png?raw=true)
+### Artículo
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/editar%20articulo.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/editar%20articulo%202.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/opciones%20articulo.png?raw=true)
+#### Guardar artículo
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/guardar.png?raw=true)
+#### Compartir artículo
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/compartir.png?raw=true)
+#### Cambiar idioma
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/cambiar%20lenguaje.png?raw=true)
+#### Buscar en el artículo
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/lupita%20abajo.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/lupita%20abajo%202.png?raw=true)
+#### Cambiar estilo
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/estilo.png?raw=true)
+#### Índice
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/indice.png?raw=true)
+### Mis listas
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/listas.png?raw=true)
+### Registrarse
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/unirse.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/registro.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/registro%202.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/registro%203.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/login.png?raw=true)
+### Sincronizar dispositivos
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/sincronizar.png?raw=true)
+
