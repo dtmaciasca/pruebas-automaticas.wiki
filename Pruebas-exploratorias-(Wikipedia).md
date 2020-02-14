@@ -11,10 +11,8 @@ Pruebas que se realizaron en otro tamaño de pantalla con el tema Sepia
 ### Inicio
 <img src="https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio.png?raw=true" width="40%">
 <img src="https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio%20lenguaje.png?raw=true" width="40%">
-
-![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio%20lenguaje.png?raw=true)
-![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio%20lenguaje%20select.png?raw=true)
-![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/incio%20next%20x%204.png?raw=true)
+<img src="https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio%20lenguaje%20select.png?raw=true" width="40%">
+<img src="https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/incio%20next%20x%204.png?raw=true" width="40%">
 ### Feed inicial
 ![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/get%20started.png?raw=true)
 ![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/noticia.png?raw=true)
