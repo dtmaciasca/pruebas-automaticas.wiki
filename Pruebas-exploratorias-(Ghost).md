@@ -13,7 +13,7 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
 
 ### Login
 Al dirigirnos por primera vez al panel de administración o al tener la sesión expirada(./ghost).
-<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Login.png" width="200">
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Login.png" width="500">
 
 ## Panel de administración
 El panel de administración se divide en tres partes: 
@@ -28,13 +28,19 @@ El panel de administración se divide en tres partes:
 Esta sección hace el manejo de todos los tipos de objetos que maneja el programa.
 
 ### Posts
+
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Posts.png)
 
 **Edit post**
+
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Edit%20Post.png)
 
 **Post status**
-<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Post%20status.png" width="40%">
+
+Al dar click en status se despliega el siguiente menú.
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Post%20status.png" width="500">
 
 **New Post**
+
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/New%20Post.png)
