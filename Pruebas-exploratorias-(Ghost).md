@@ -18,6 +18,13 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
     * [Páginas](#páginas)
     * [Tags](#tags)
     * [Staff](#staff)
+* [Sección Settings](#sección-settings)
+    * [Configuración general](#configuración-general)
+    * [Configuración general](#configuración-general)
+    * [Diseño](#diseño)
+    * [Inyección de código](#inyección-de-código)
+    * [Integraciones](#integraciones)
+    * [Labs](#labs)
 
 ### Login
 Al dirigirnos por primera vez al panel de administración o al tener la sesión expirada(./ghost).
@@ -112,3 +119,37 @@ Al dar click en uno de los usuarios, se puede editar la información del mismo.
 Se pueden agregar usuarios por medio del botón de "invite people". Se usa el correo como identificador único.
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Invite%20people.png)
+
+## Sección Settings
+
+En la sección de configuración podemos cambiar parámetros de la página tales como el título, la descripción, la zona horaria, los links del menú principal, la inyección de código, las integraciones, entre otros.
+
+### Configuración general
+
+En esta sección se pueden cambiar algunos parámetros de la página: Título, zona horaria, íconos, entre otros.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/configuracion%20general.png)
+
+### Diseño
+
+En esta sección podemos modificar las páginas que aparecen en el menú principal de la página y crear los enlaces correspondientes. También se pueden cambiar los temas de la página.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Design.png)
+
+### Inyección de código
+
+En esta sección se puede agregar código css adicional para darle estilo personalizado a las páginas y a los posts.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Code%20injection.png)
+
+### Integraciones
+
+Todos aquellos elementos extras (que no son texto) son configurados aquí: Videos de youtube o tweets, por ejemplo.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Integrations.png)
+
+### Labs
+
+Esta sección permite probar funcionalidad que está todavía en beta.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Labs.png)
