@@ -8,6 +8,11 @@ Pruebas que se realizaron en otro tamaño de pantalla con el tema Sepia
 **Video**: https://www.youtube.com/watch?v=rZPtqHAGsUk&feature=youtu.be
 
 ## Interacción con la aplicación
+En esta sección observaremos la navegabilidad de la aplicación y las funciones a las que un usuario accede. Primero se presentará un mapeo de esta y luego pantallazos específicos de la aplicación.
+
+### Navegabilidad
+<img src="https://www.lucidchart.com/publicSegments/view/b2ea1d16-1497-490f-9762-b9cda7f031ec/image.png">
+
 ### Inicio
 <img src="https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio.png?raw=true" width="40%">
 <img src="https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/inicio%20lenguaje.png?raw=true" width="40%">
