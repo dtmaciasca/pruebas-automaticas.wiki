@@ -48,4 +48,32 @@ Pruebas que se realizaron en otro tamaño de pantalla con el tema Sepia
 ![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/login.png?raw=true)
 ### Sincronizar dispositivos
 ![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/sincronizar.png?raw=true)
-
+### Historial
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/historial.png?raw=true)
+### Colaboración de edición
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/ayudar%20a%20editar.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/ayudar%20a%20editar%202.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/ayudar%20a%20editar%203.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/ayudar%20a%20editar%204.png?raw=true)
+### Menú preferencias
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/menu.png?raw=true)
+#### Configuración
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/settings.png?raw=true)
+#### Notificaciones
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/notificaciones.png?raw=true)
+#### Personalización
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/personalizacion.png?raw=true)
+#### Donaciones
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/donar.png?raw=true)
+#### Información sobre wikipedia
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/about.png?raw=true)
+#### Ayuda
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/faq.png?raw=true)
+### Artículos guardados
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/ver%20guardados.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/articulo%20guardado.png?raw=true)
+### Ruteo adicional
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/personalizar%202.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/personalizar%203.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/explorar.png?raw=true)
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/feed%20inicial.png?raw=true)
