@@ -27,6 +27,8 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
     * [Labs](#labs)
     * [Configuración personal](#configuración-personal)
 
+![](https://www.lucidchart.com/publicSegments/view/3c71d9f1-900f-45eb-9247-a304587cfb37/image.png)
+
 ### Login
 Al dirigirnos por primera vez al panel de administración o al tener la sesión expirada(./ghost).
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Pruebas%20exploratorias/Login.png" width="500">
