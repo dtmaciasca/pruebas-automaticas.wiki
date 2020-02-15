@@ -22,7 +22,7 @@ Nuestro Jenkins, así como el dashboard, estarían montados sobre la nube de Ama
 
 ![](https://www.lucidchart.com/publicSegments/view/2c8a7fd2-0a9d-402c-a106-04a35bc845a8/image.png)
 
-# Diagrama de Información
+# Vista de Información
 
 Utilizar Jenkins como orquestador de pruebas automáticas tiene muchos beneficios, pero el que nos interesa para el caso de uso son sus pipelines. Con ellos podemos correr pruebas de casi cualquier tipo siguiendo 3 stages: Checkout del código fuente, compilar o correr el programa y correr sus pruebas. A continuación se va a explicar cómo se va a llevar a cabo.
 
