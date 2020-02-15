@@ -119,3 +119,20 @@ El grupo se reunió por Zoom para definir los detalles de la propuesta final y p
 * Diagrama de Despliegue
 
 Por último se asignaron responsabilidades, y se comentaron los avances hechos en la estrategia de pruebas tanto para Wikipedia como para Ghost.
+
+# Febrero 15, 2020
+
+El grupo entero se reunió con el profesor presencialmente. La idea de la reunión fue la de sustentar el avance del proyecto mostrando las siguientes cosas:
+
+* Arquitectura y solució propuesta
+* Pruebas exploratorias
+* Documentación de instalación
+* Estrategia de pruebas
+
+Igualmente se realizaron varias preguntas a las que el profesor respondió. Entre ellas se encuentran:
+
+**¿Tiene sentido tener una prueba headful que no muestre el explorador ejecutando las pruebas?**
+No, el headful debe ser visto porque es la manera más sencilla de ver que la prueba se está ejecutando.
+
+**¿Es posible correr pruebas en emuladores sobre una máquina virtual?**
+No, según experiencia del profesor es difíficl correr un emulador sobre una máquina virtual. Se recomienda correr emuladores sobre máquinas físicas por limitaciones técnicas.
