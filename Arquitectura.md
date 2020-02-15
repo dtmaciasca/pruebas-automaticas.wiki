@@ -23,3 +23,11 @@ Nuestro Jenkins, así como el dashboard, estarían montados sobre la nube de Ama
 ![](https://www.lucidchart.com/publicSegments/view/2c8a7fd2-0a9d-402c-a106-04a35bc845a8/image.png)
 
 # Diagrama de Información
+
+Utilizar Jenkins como orquestador de pruebas automáticas tiene muchos beneficios, pero el que nos interesa para el caso de uso son sus pipelines. Con ellos podemos correr pruebas de casi cualquier tipo siguiendo 3 stages: Checkout del código fuente, compilar o correr el programa y correr sus pruebas. A continuación se va a explicar cómo se va a llevar a cabo.
+
+Se van a configurar una serie de Jobs/Projects que no son más sino tareas ejecutables que van a correr nuestros pipelines. Un ejemplo serían las pruebas e2e headless utilizando protractor contra nuestra aplicación Ghost. De esta manera, se van a tener varios Jobs que encapsulan cada uno de los tipos de pruebas a ejecutar. Estos Jobs se van a organizar en vistas por aplicación a probar. Por ejemplo, se va a configurar una vista de Ghost donde se encontrarán todos los tipos de prueba a ejecutar, otra vista de Wikipedia Android y otra para la otra aplicación a probar. Estos Builds van a ser corridos a mano, utilizando la UI de Jenkins. Al final de su ejecución, se puede configurar post-build steps si es necesario y/o artefactos con los resultados de las pruebas.
+
+En la gráfica a continuación se ve más claramente el flujo de los pipelines a configurar y lo que se pretender tener al final de éste. 
+
+![](https://i.ibb.co/0srTvsv/Pruebas-Automaticas-Page-2-1.png)
