@@ -11,3 +11,4 @@
         1. [Ghost](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas-Ghost)
         1. [Wikipedia](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas-Wikipedia)
     1. [Arquitectura](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Arquitectura)
+    1. [Video Sprint 1](https://youtu.be/XhGT6OfcbW0) 
