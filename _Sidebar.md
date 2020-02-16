@@ -11,4 +11,4 @@
         1. [Ghost](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas-Ghost)
         1. [Wikipedia](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas-Wikipedia)
     1. [Arquitectura](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Arquitectura)
-    1. [Video Sprint 1](https://youtu.be/XhGT6OfcbW0) 
+    1. [Video Sprint 1](https://uniandes-my.sharepoint.com/:v:/g/personal/se-mende_uniandes_edu_co/ETsnDhOQunFIuSHqoXMXsVIBo-tGXnFaccI1qgBB_N1Ksg?e=Gtszwb) 
