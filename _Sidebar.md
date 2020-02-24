@@ -13,3 +13,5 @@
     1. [Arquitectura](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Arquitectura)
     1. [Video Sprint 1](https://youtu.be/2PSUIrbNgFM) 
 * [Sprint 2](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Sprint-2)
+    1. [Bitácora](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Bit%C3%A1cora-(Sprint-2))
+
