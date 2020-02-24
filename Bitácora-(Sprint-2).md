@@ -2,7 +2,7 @@
 
 Reunión de grupo que tuvo lugar de manera presencial con participación total de los integrantes. En ella discutimos las tareas a realizar durante el primer microsprint del [Sprint 2](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Sprint-1).
 
-Se realizo la instalación de Jenkins en cada uno de los computadores personales de cada integrante, se configuraron todos de la misma manera. El grupo se puso de acuerdo de como se van utilizar los pipeline para las pruebas, de como seria su estructura y se definieron los mockups de las priemeras pantallas que se van a realizar. 
+Se realizo la instalación de Jenkins en cada uno de los computadores personales de cada integrante, se configuraron todos de la misma manera. El grupo se puso de acuerdo de como se van utilizar los pipeline para las pruebas, de como seria su estructura y se definieron los mockups de las primeras pantallas que se van a realizar. 
 
 ![](https://www.lucidchart.com/publicSegments/view/98df5c00-268c-4741-b4a5-bb13ee748c85/image.png)
 
