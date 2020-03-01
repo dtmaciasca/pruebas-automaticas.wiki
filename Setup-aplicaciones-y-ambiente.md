@@ -199,10 +199,10 @@ La aplicación esta configurada para permitir la instalación en una versión de
 ### Android Studio
 
 Importar el proyecto en Android Studio, para ello se debe hacer lo siguiente:
-* Abrir ~~~~ File ~~~~
+* Abrir File
 * Importar proyecto
-* Seleccionar ~~~~ build.gradle ~~~~ que se encuentra en el directorio del proyecto
-* Clic ~~~~ OK ~~~~
+* Seleccionar build.gradle que se encuentra en el directorio del proyecto
+* Clic OK
 
 
 
