@@ -6,11 +6,11 @@ Wikipedia es una es una enciclopedia libre de varios idiomas y que se puede edit
 
 ## Tiempo disponible para pruebas: 
 
-* 8 horas semanales de 2 personas. 
+* 2 horas semanales 1 persona
 
 ## Recursos del proyecto: 
 
-* Máquina local windows y Mac
+* Máquina local Mac
 * Código fuente
 * Emulador Android Studio
  
