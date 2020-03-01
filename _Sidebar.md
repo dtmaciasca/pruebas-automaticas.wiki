@@ -12,6 +12,7 @@
     1. [Estrategia de pruebas (Pruebas exploratorias)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas)
         1. [Ghost](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas-Ghost)
         1. [Wikipedia](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas-Wikipedia)
+        1. [GNUCash](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas-GNUCash)
     1. [Arquitectura](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Arquitectura)
     1. [Video Sprint 1](https://youtu.be/2PSUIrbNgFM) 
 * [Sprint 2](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Sprint-2)
