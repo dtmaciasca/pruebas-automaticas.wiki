@@ -1,10 +1,6 @@
 # Descripción de la app
 
-Ghost es un CMS escrito en Node JS orientado en la simplicidad, performance y utilizando las herramientas que los desarrolladores prefieren.
-
-**Página**: https://ghost.org/
-
-**Repositorio**: https://github.com/TryGhost/Ghost
+Wikipedia es una es una enciclopedia libre de varios idiomas y que se puede editar de manera colaborativa donde han redactado más de 2000 millones de artículos. Esta para IPhone y Android pero la versión que vamos a probar es la de Android, este es compatible con las versiones 4.4 (Kitkat) y superiores. Actualmente hay dos versiones de la aplicación una estable y una beta.
 
 # Contexto de ejecución 
 
