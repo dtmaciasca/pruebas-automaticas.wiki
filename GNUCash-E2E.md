@@ -1,16 +1,20 @@
 # Descripción
 
-Wikipedia es una es una enciclopedia libre de varios idiomas y que se puede editar de manera colaborativa donde han redactado más de 2000 millones de artículos. Esta para IPhone y Android pero la versión que vamos a probar es la de Android, este es compatible con las versiones 4.4 (Kitkat) y superiores. Actualmente hay dos versiones de la aplicación una estable y una beta.
+GNUCash es una aplicación móvil, desarrollada de forma nativa para administrar las finanzas personales y de pequeñas empresas.
+
+Página: https://www.gnucash.org/
+
+Repositorio: https://github.com/codinguser/gnucash-android
 
 # Contexto de ejecución 
 
 ## Tiempo disponible para pruebas: 
 
-* 8 horas semanales de 1 persona. 
+* 8 horas semanales de 2 persona. 
 
 ## Recursos del proyecto: 
 
-* Maquina local Mac
+* Maquina local Windows y Mac
 * Código fuente
  
 # Objetivos del proceso de pruebas.  
@@ -23,9 +27,13 @@ Conocer el flujo de las funcionalidades principales.
 
 Tipos de pruebas que se realizaron con los elementos anteriores descritos en la estrategia:  
 
-* Búsqueda de artículos
-* Modificación de artículos
-* Cambiar idioma
+* Creación cuenta
+* Edición cuenta
+* Detalle cuenta
+* Crear Subcuenta
+* Editar Subcuenta
+* Detalle Subcuenta
+* Crear Transacciones
 
 # Tipos y niveles de pruebas 
 
