@@ -16,6 +16,7 @@ Repositorio: https://github.com/codinguser/gnucash-android
 
 * Maquina local Windows y Mac
 * Código fuente
+* Emulador Android Studio
  
 # Objetivos del proceso de pruebas.  
 
