@@ -2,3 +2,4 @@ Se hicieron pruebas exploratorias de Ghost (Web) y de Wikipedia (Móvil). Los de
 
 * [Ghost (Web)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias-(Ghost))
 * [Wikipedia (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias-(Wikipedia))
+* [GNUCash (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias-(GNUCash))
