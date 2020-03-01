@@ -24,7 +24,7 @@ Ghost debe ser capáz de aguantar una prueba random utilizando la técnica de "M
 
 # Funcionalidades a probar 
 
-La prueba monkey va a contemplar cuatro tipo de acciones:
+Se desarrolla una prueba en Cypress que ejecuta de manera aleatoria los siguientes elementos:
 
 * Anchor tags
 * Botones
