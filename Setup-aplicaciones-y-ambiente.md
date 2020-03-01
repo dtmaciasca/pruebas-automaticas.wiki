@@ -2,6 +2,7 @@ En esta página se muestra el proceso de instalación y pasos necesarios para ha
 
 * [Ghost](#ghost)
 * [Wikipedia](#wikipedia)
+* [GNUCash](#gnucash)
 
 # Ghost
 
@@ -165,3 +166,44 @@ Seleccione en Use classpath of module la app.<br/>
 
 * Todos los Test <br/>
 ![](https://upload.wikimedia.org/wikipedia/mediawiki/thumb/7/79/Android-studio-run-configuration-test-all.png/600px-Android-studio-run-configuration-test-all.png)
+
+# GNUCash
+
+A continuación mostramos los pasos para instalar la aplicación GNUCash (Android) en un ambiente de desarrollo.
+
+## Prerrequisitos
+
+* Android SDK
+* Android Studio
+
+## Código fuente
+
+El código fuente se encuentra en un repositorio público en Github. Se puede clonar del siguiente link.
+~~~~
+https://github.com/codinguser/gnucash-android.git
+~~~~
+
+## Setup e Instalación
+### Gradle
+
+Configurar la variable de entorno de la locación del SDK
+
+~~~~
+export ANDROID_HOME=/home/<user>/tools/android-sdk
+~~~~
+
+Ejecutar el siguiente comando dentro de la carpeta del proyecto. Esta construye el proyecto y lo instala en el dispositivo Android conectado o en el emulador en ejecución.
+
+La aplicación esta configurada para permitir la instalación en una versión de desarrollo y producción en manera paralela.
+
+### Android Studio
+
+Importar el proyecto en Android Studio, para ello se debe hacer lo siguiente:
+* Abrir ~~~~ File ~~~~
+* Importar proyecto
+* Seleccionar ~~~~ build.gradle ~~~~ que se encuentra en el directorio del proyecto
+* Clic ~~~~ OK ~~~~
+
+
+
+
