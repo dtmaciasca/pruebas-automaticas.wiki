@@ -1,4 +1,4 @@
-Se probo la aplicación desde diferentes dispositivos de Android, donde evidenciamos que el aplicativo esta diseñado para todos los tipos de tamaño del celular. Se realizo un vídeo donde se muestra la ejecución de las pruebas y el comportamiento de las funcionalidades.
+Se probo la aplicación desde un dispositivo de Android, para conocer las funcionalidades que provee la aplicación. 
 
 # Interacción con la aplicación
 
