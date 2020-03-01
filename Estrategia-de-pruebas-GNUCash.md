@@ -20,11 +20,11 @@ GNUCash es una aplicación móvil, desarrollada de forma nativa para administrar
  
 # Objetivos del proceso de pruebas.
 
-Adquirir conocimiento de las funcionalidades de la aplicación.
-Realizar las pruebas exploratorias de forma manual.
-Realizar pruebas exploratorias a la versión beta.
-Probar la aplicacion desde el emulador en un dispositivo tipo Nexua 5 API 26. 
-Realizar las pruebas de las funcionalidades Core.
+Adquirir conocimiento de las funcionalidades de la aplicación. <br/>
+Realizar las pruebas exploratorias de forma manual. <br/>
+Realizar pruebas exploratorias a la versión beta.<br/>
+Probar la aplicacion desde el emulador en un dispositivo tipo Nexua 5 API 26.  <br/>
+Realizar las pruebas de las funcionalidades Core.<br/>
 
 # Funcionalidades a probar 
 
