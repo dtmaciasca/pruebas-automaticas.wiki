@@ -20,9 +20,9 @@ Repositorio: https://github.com/codinguser/gnucash-android
  
 # Objetivos del proceso de pruebas.  
 
-Realizar pruebas E2E de las funcionalidades Core.
-Realizar las pruebas en dos proveedores diferentes: Jest y Appium.
-Conocer el flujo de las funcionalidades principales.
+Realizar pruebas E2E de las funcionalidades Core. <br/>
+Realizar las pruebas en dos proveedores diferentes: Jest y Appium. <br/>
+Conocer el flujo de las funcionalidades principales. <br/>
 
 # Funcionalidades a probar 
 
