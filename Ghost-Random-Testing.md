@@ -20,27 +20,19 @@ Ghost es un CMS escrito en Node JS orientado en la simplicidad, performance y ut
  
 # Objetivos del proceso de pruebas.
 
-Ghost permite correr la aplicación localmente tal como se explica en nuestra [guía](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Setup-aplicaciones-y-ambiente). Por lo mismo, tenemos acceso a todos los recursos con los que cuenta el programa: Base de datos, código fuente (con pruebas unitarias), y todas las dependencias. Inicialmente se espera tener pruebas exploratorias, para conocer el sistema, aunque pruebas unitarias también pueden ser ejecutadas ya que se cuenta con el código correspondiente.
+Ghost debe ser capáz de aguantar una prueba random utilizando la técnica de "Monkey". Un monkey es desarrollado en Cypress en donde primero se loguea al sistema, como usuario _owner_ para luego proceder a realizar acciones al azar.
 
 # Funcionalidades a probar 
 
-Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia:  
+La prueba monkey va a contemplar cuatro tipo de acciones:
 
-* Depliegue de página de preview
-* Login
-* Creación de usuario
-* Búsqueda de _posts_ y _páginas_
-* Control de acceso de usuario creado con diferentes permisos
-* Creación y visualización de _post_ nuevo
-* Modificación y visualización de _post_ previamente creado
-* Creación y visualización de _página_ nueva
-* Modificación y visualización de _página_ previamente creada
-* Creación de _tags_ (Regular, Primario, e interno)
-* Modificación y visualización de _páginas_ y _posts_ con nuevos _tags_
+* Anchor tags
+* Botones
+* Texto
+* Selectores
 
 # Tipos y niveles de pruebas
 
 | Nivel de prueba  | Tipo de prueba  |
 |---|---|
-| Pruebas de aceptación   | Pruebas exploratorias  |
-| Pruebas de unidad  | Pruebas unitarias  |
+| Pruebas de sistema   | Monkey testing  |
