@@ -12,7 +12,7 @@ Wikipedia es una es una enciclopedia libre de varios idiomas y que se puede edit
 
 * Máquina local windows y Mac
 * Código fuente
-* Base de datos
+* Emulador Android Studio
  
 # Objetivos del proceso de pruebas.
 
