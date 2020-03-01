@@ -202,7 +202,7 @@ Importar el proyecto en Android Studio, para ello se debe hacer lo siguiente:
 * Abrir File
 * Importar proyecto
 * Seleccionar build.gradle que se encuentra en el directorio del proyecto
-* Clic OK
+* Click OK
 
 
 
