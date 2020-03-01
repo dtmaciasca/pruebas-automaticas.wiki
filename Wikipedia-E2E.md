@@ -13,6 +13,7 @@ Wikipedia es una es una enciclopedia libre de varios idiomas y que se puede edit
 * Maquina local Mac
 * Código fuente
 * Emulador Android Studio
+* Jenkins
 
 # Objetivos del proceso de pruebas.  
 
