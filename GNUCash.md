@@ -1,0 +1,1 @@
+GNUCash es una aplicación financiera personal y de pequeñas empresas de código abierto.  Permite administrar montos de bienes y gastos y saldos de apertura de capital de inversión.
