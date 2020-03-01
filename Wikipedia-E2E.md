@@ -16,11 +16,11 @@ Wikipedia es una es una enciclopedia libre de varios idiomas y que se puede edit
 
 # Objetivos del proceso de pruebas.  
 
-Realizar pruebas E2E de las funcionalidades Core.
-Probar diferentes proveedores para Android.
-Realizar las pruebas en dos proveedores diferentes: Jest y Appium.
-Conocer el flujo de las funcionalidades principales.
-Probar la ejecución y despliegue de las pruebas en Jenkins. 
+Realizar pruebas E2E de las funcionalidades Core. <br/>
+Probar diferentes proveedores para Android. <br/>
+Realizar las pruebas en dos proveedores diferentes: Jest y Appium. <br/>
+Conocer el flujo de las funcionalidades principales. <br/>
+Probar la ejecución y despliegue de las pruebas en Jenkins. <br/>
 
 # Funcionalidades a probar 
 
