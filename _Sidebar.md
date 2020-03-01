@@ -16,6 +16,7 @@
     1. [Video Sprint 1](https://youtu.be/2PSUIrbNgFM) 
 * [Sprint 2](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Sprint-2)
     1. [Bitácora](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Bit%C3%A1cora-(Sprint-2))
+    1. [Estrategia de pruebas (Pruebas E2E)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas)
     1. [Estrategia de pruebas (Pruebas Random)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas)
         1. [Ghost](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-Random-Testing)
         1. [Wikipedia](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas-Wikipedia)
