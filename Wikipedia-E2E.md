@@ -29,7 +29,7 @@ Tipos de pruebas que se realizaron con los elementos anteriores descritos en la 
 
 * Búsqueda de artículos
 * Modificación de artículos
-* Cambiar idioma
+* On boarding
 
 # Tipos y niveles de pruebas 
 
