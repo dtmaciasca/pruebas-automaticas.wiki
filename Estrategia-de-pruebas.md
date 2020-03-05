@@ -1,20 +1,20 @@
 # Sprint 1 (Pruebas E2E)
 
-* [Ghost (Web)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias-(Ghost))
-* [Wikipedia (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas-Wikipedia)
-* [GNUCash (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas-GNUCash)
+* [Ghost (Web)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-e2e)
+* [Wikipedia (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-e2e)
+* [GNUCash (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-e2e)
 
 # Sprint 2 
 
 ## Pruebas Random
 
-* [Ghost (Web)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias-(Ghost))
-* [Wikipedia (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas-Wikipedia)
-* [GNUCash (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas-GNUCash)
+* [Ghost (Web)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-Random-Testing)
+* [Wikipedia (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-Random-Testing)
+* [GNUCash (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-Random-Testing)
 
 ## Pruebas BDT
 
-* [Ghost (Web)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias-(Ghost))
-* [Wikipedia (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas-Wikipedia)
-* [GNUCash (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas-GNUCash)
+* [Ghost (Web)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-BDT-Testing)
+* [Wikipedia (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-BDT-Testing)
+* [GNUCash (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-BDT-Testing)
 
