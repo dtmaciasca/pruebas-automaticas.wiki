@@ -27,8 +27,6 @@ Realizar las pruebas en Cypress con Cucumber.<br/>
 
 Tipos de pruebas que se realizaron con los elementos anteriores descritos en la estrategia:  
 
-## Cypress
-
 * Crear/Publicar Post
 * Modificar Post
 * Visualizar un Post
