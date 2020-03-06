@@ -25,7 +25,7 @@ Wikipedia es una es una enciclopedia libre de varios idiomas y que se puede edit
 Tipos de pruebas que se realizaron con los elementos anteriores descritos en la estrategia:  
 
 * Búsqueda de artículos
-* Modificación de artículos
+* Login
 * Cambiar idioma
 
 # Tipos y niveles de pruebas 
