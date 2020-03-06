@@ -31,9 +31,11 @@ Tipos de pruebas que se realizaron con los elementos anteriores descritos en la 
 * Crear/Publicar Post
 * Modificar Post
 * Visualizar un Post
+* Borrar un Post
 * Crear/Publicar Página
 * Visualizar una página
 * Modificar página
+* Borrar página
 
 # Tipos y niveles de pruebas 
 
