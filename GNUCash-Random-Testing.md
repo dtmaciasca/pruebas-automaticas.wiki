@@ -21,7 +21,7 @@ Repositorio: https://github.com/codinguser/gnucash-android
  
 # Objetivos del proceso de pruebas.
 
-GNUCash debe ser capáz de aguantar una prueba random utilizando la técnica de "Monkey". Un monkey que se ejecuta desde el adb que provee Android Studio.
+GNUCash debe ser capáz de aguantar una prueba random utilizando la técnica de "Monkey". Un monkey que se ejecuta desde el adb que provee Android Studio. Probar el máximo de eventos que soporta la aplicación.
 
 # Funcionalidades a probar 
 
