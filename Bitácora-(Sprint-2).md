@@ -37,3 +37,8 @@ Se realizó la investigación sobre como realizar la interfaz de la aplicación 
 Se realizó la investigación de GNU Cash y se documentó la arquitectura, set up y navegabilidad en la wiki.
 
 Se diseñaron las estrategias de prueba e2e y se implementaron en Cypress y Puppeteer para Ghost. En el caso de Wikipedia se intentaron implementar en Jest y Apium. Adicionalmente, se corrieron pruebas random para Ghost en Cypress y, para Wikipedia y GNU cash se utilizó el adb de android para correr monkeys.
+
+# Marzo 03, 2020
+
+Durante la semana se trabajo en las pruebas BDT para cada unas de las aplicaciones, para las móviles se decidió trabajar con Calabash y para la Web con Cucumber. Tambien se trabaja en la generación del pipeline, recibiendo parametros de entrada para ejecutar las pruebas E2E y las de Random desde Jenkins. 
+
