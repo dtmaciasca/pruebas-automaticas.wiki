@@ -7,6 +7,7 @@ Wikipedia es una es una enciclopedia libre de varios idiomas y que se puede edit
 ## Tiempo disponible para pruebas: 
 
 * 2 horas semanales 1 persona
+* 8 horas semanales por máquina
 
 ## Recursos del proyecto: 
 
@@ -17,6 +18,7 @@ Wikipedia es una es una enciclopedia libre de varios idiomas y que se puede edit
 # Objetivos del proceso de pruebas.
 
 Wikipedia debe ser capáz de aguantar una prueba random utilizando la técnica de "Monkey". Un monkey que se ejecuta desde el adb que provee Android Studio.
+Probar el máximo de eventos que soporta la aplicación.
 
 # Funcionalidades a probar 
 
