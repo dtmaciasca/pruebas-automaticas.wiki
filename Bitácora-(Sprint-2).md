@@ -42,3 +42,5 @@ Se diseñaron las estrategias de prueba e2e y se implementaron en Cypress y Pupp
 
 Durante la semana se trabajo en las pruebas BDT para cada unas de las aplicaciones, para las móviles se decidió trabajar con Calabash y para la Web con Cucumber. Tambien se trabaja en la generación del pipeline, recibiendo parametros de entrada para ejecutar las pruebas E2E y las de Random desde Jenkins. 
 
+En la sustentación del día de hoy, se mostró el avance con Jenkins y algunas pruebas que se realizaorn en los aplicativos. Se llego a la conclusión de que se debe modificar un poco la estrategia de las pruebas realizadas con los monkeys. 
+
