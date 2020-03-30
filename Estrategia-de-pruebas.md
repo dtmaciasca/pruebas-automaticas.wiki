@@ -18,3 +18,10 @@
 * [Wikipedia (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-BDT-Testing)
 * [GNUCash (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-BDT-Testing)
 
+# Sprint 3
+
+## Pruebas VRT
+
+* [Ghost (Web)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-VRT-Testing)
+* [Wikipedia (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-VRT-Testing)
+* [GNUCash (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-VRT-Testing)
