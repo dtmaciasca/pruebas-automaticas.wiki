@@ -29,3 +29,7 @@
         1. [Ghost](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-BDT-Testing)
         1. [Wikipedia](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-BDT-Testing)
         1. [GNUCash](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-BDT-Testing)
+   1. [Estrategia de pruebas (Pruebas VRT)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas)
+        1. [Ghost](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-VRT-Testing)
+        1. [Wikipedia](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-VRT-Testing)
+        1. [GNUCash](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-VRT-Testing)
