@@ -25,3 +25,9 @@
 * [Ghost (Web)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-VRT-Testing)
 * [Wikipedia (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-VRT-Testing)
 * [GNUCash (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-VRT-Testing)
+
+## Generación de datos
+
+* [Ghost (Web)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-VRT-Testing)
+* [Wikipedia (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-VRT-Testing)
+* [GNUCash (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-VRT-Testing)
