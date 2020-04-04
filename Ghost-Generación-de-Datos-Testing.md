@@ -20,7 +20,8 @@ Repositorio: https://github.com/TryGhost/Ghost
  
 # Objetivos del proceso de pruebas.  
 
-Realizar pruebas de generación de datos con Mocakroo y Cypress.<br/>
+Realizar pruebas a las funcionalidades core bajo generación de datos. 
+Realizar pruebas con Mocakroo y Cypress.<br/>
 Ejecutarlas desde Jenkins.<br/>
 
 # Funcionalidades a probar 
