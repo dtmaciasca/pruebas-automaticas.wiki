@@ -20,15 +20,20 @@ Repositorio: https://github.com/codinguser/gnucash-android
  
 # Objetivos del proceso de pruebas.  
 
-* Realizar pruebas VRT comparando las imágenes obtenidas en diferentes pruebas E2E.
-* Realizar las pruebas con Calabash y ResembleJs.
+* Realizar pruebas de las funcionalidades core con generación de datos. 
+* Realizar las pruebas con Mockaroo y Calabash.
 * Ejecutarlas desde Jenkins.
 
 # Funcionalidades a probar 
 
 Las siguientes funcionalidades:
 
-* 
+* Crear cuenta
+* Modificar cuenta
+* Crear Transacción
+* Modificar Transacción
+* Crear Transacción
+* Validar transacción
 
 # Tipos y niveles de pruebas 
 
