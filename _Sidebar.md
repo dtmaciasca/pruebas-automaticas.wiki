@@ -39,3 +39,4 @@
         1. [Ghost](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-Generación-de-Datos-Testing)
         1. [Wikipedia](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-Generación-de-Datos-Testing)
         1. [GNUCash](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-Generación-de-Datos-Testing)
+* [Trello](https://trello.com/b/95ZKQfVi/grupo4-pruebas-automaticas)
