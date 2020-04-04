@@ -35,3 +35,7 @@
         1. [Ghost](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-VRT-Testing)
         1. [Wikipedia](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-VRT-Testing)
         1. [GNUCash](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-VRT-Testing)
+   1. [Estrategia de pruebas (Generación de datos)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas)
+        1. [Ghost](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-Generación-de-Datos-Testing)
+        1. [Wikipedia](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-Generación-de-Datos-Testing)
+        1. [GNUCash](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-Generación-de-Datos-Testing)
