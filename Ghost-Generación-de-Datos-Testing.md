@@ -37,7 +37,6 @@ Las siguientes funcionalidades:
 * Buscar
 * Diseño
 * Invitar personas
-* Crear tag
 
 # Tipos y niveles de pruebas 
 
