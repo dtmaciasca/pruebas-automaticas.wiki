@@ -41,7 +41,7 @@
         1. [GNUCash](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-Generación-de-Datos-Testing)
 * [Sprint 4](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Sprint-4)
    1. [Bitácora](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Bit%C3%A1cora-(Sprint-4))
-   1. [Estrategia de pruebas (Mutación)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas)
+   1. [Estrategia de pruebas (Pruebas de Mutación)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas)
         1. [Ghost](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-Mutation-Testing)
         1. [Wikipedia](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-Mutation-Testing)
         1. [GNUCash](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-Mutation-Testing)
