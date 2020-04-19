@@ -31,3 +31,11 @@
 * [Ghost (Web)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-Generación-de-Datos-Testing)
 * [Wikipedia (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-Generación-de-Datos-Testing)
 * [GNUCash (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-Generación-de-Datos-Testing)
+
+# Sprint 4
+
+## Pruebas Mutación
+
+* [Ghost (Web)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-Mutation-Testing)
+* [Wikipedia (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-Mutation-Testing)
+* [GNUCash (Móvil)](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-Mutation-Testing)
