@@ -20,20 +20,13 @@ Repositorio: https://github.com/codinguser/gnucash-android
  
 # Objetivos del proceso de pruebas.  
 
-* Realizar pruebas de las funcionalidades core con generación de datos. 
-* Realizar las pruebas con Mockaroo y Calabash.
+* Realizar pruebas de mutación con MDroid.
+* Ejecutar todos los test para ver que mutantes sobrevivieron. 
 * Ejecutarlas desde Jenkins.
 
 # Funcionalidades a probar 
 
-Las siguientes funcionalidades:
-
-* Crear cuenta
-* Modificar cuenta
-* Crear Transacción
-* Modificar Transacción
-* Crear Transacción
-* Validar transacción
+Generar mutantes de las funcionalidades core.
 
 # Tipos y niveles de pruebas 
 
