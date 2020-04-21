@@ -21,6 +21,7 @@ Repositorio: https://github.com/codinguser/gnucash-android
 # Objetivos del proceso de pruebas.  
 
 * Realizar pruebas de mutación con MDroid.
+* Realizar pruebas de mutación con MutAPK, generando 50 mutantes.
 * Ejecutar todos los test para ver que mutantes sobrevivieron. 
 * Ejecutarlas desde Jenkins.
 
