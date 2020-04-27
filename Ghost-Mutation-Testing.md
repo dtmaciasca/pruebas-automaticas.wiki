@@ -30,5 +30,5 @@ Generarán mutantes para las funcionalidades core.
 
 # Tipos y niveles de pruebas 
 
-**Nivel de prueba:** Pruebas de aceptación <br />
-**Tipo de prueba:** Pruebas E2E 
+**Nivel de prueba:** Pruebas de unidad <br />
+**Tipo de prueba:** Pruebas unitarias
