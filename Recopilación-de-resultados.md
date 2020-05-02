@@ -65,3 +65,5 @@ Siguiendo la misma idea que GNU Cash, se guarda el resultado de la ejecución de
 Al dar click sobre el archivo, vemos la traza completa de la ejecución del monkey.
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Resultados/Resultados%20Wikipedia%20-%20Random%202.png)
+
+### Mutation
