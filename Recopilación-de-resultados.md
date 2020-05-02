@@ -67,3 +67,15 @@ Al dar click sobre el archivo, vemos la traza completa de la ejecución del monk
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Resultados/Resultados%20Wikipedia%20-%20Random%202.png)
 
 ### Mutation
+
+Aquí se observa la generación de dos mutantes con MutAPK:
+
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/Generacion_mutante.png?raw=true)
+
+Se corrió una prueba BDT para el primer mutante.
+
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/Mutante_parameter.png?raw=true)
+
+El reporte obtenido para el BDT es el siguiente:
+
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/Reporte.png?raw=true)
