@@ -24,6 +24,16 @@ En este caso, al estar usando únicamente una versión, se forzó la creación d
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Resultados/Resultados%20GNU%20Cash%20-%20VRT%202.png)
 
+### Random
+
+En este caso, se está utilizando la opción monkey del adb del sdk de android. Los resultados son guardados, si la opción es seleccionada en un archivo que es expuesto en los archivos de configuración. El nombre del archivo es monkey_results.txt.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Resultados/Resultados%20GNU%20Cash%20-%20Random.png)
+
+Al dar click sobre el archivo, vemos la traza completa de la ejecución del monkey.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Resultados/Resultados%20GNU%20Cash%20-%20Random%202.png)
+
 ## Wikipedia
 
 ### BDT
@@ -45,3 +55,13 @@ Para mostrar los resultados de VRT en wikipedia, se empleó la misma técnica. E
 De igual forma, se forzó la creación de una imágen usando un treshold de cero.
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Resultados/Resultados%20Wikipedia%20-%20VRT%202.png)
+
+### Random
+
+Siguiendo la misma idea que GNU Cash, se guarda el resultado de la ejecución del monkey random en el archivo del mismo nombre
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Resultados/Resultados%20Wikipedia%20-%20Random.png)
+
+Al dar click sobre el archivo, vemos la traza completa de la ejecución del monkey.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Resultados/Resultados%20Wikipedia%20-%20Random%202.png)
