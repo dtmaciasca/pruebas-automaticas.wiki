@@ -14,6 +14,16 @@ Al dar click en una de las pruebas, podemos ver el detalle de las mismas:
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Resultados/Resultados%20GNU%20Cash%20-%20BDT%202.png)
 
+### VRT
+
+Para mostrar los resultados de VRT, se archivan las imagenes con las diferencias entre las imágenes si la opción ha sido seleccionada. Estos se pueden ver en el menú principal de una ejecución de Jenkins de la siguiente manera:
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Resultados/Resultados%20GNU%20Cash%20-%20VRT.png)
+
+En este caso, al estar usando únicamente una versión, se forzó la creación de una imágen de diferencia configurando el treshold a cero. Las diferencias se verían de la siguiente manera al dar click sobre una de las imagenes.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Resultados/Resultados%20GNU%20Cash%20-%20VRT%202.png)
+
 ## Wikipedia
 
 ### BDT
@@ -25,3 +35,13 @@ Utilizando la misma técnica y el mismo plugin que con GNU cash, se pueden ver l
 En este caso, quisimos mostrar un reporte que falló para ver cuál sería la diferencia con uno satisfactorio y, sobre todo, cómo se vería el detalle al hacer click sobre el mismo.
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Resultados/Resultados%20Wikipedia%20-%20BDT%202.png)
+
+### VRT
+
+Para mostrar los resultados de VRT en wikipedia, se empleó la misma técnica. El menú se ve de manera similar al anterior, esta vez sobre una ejecución de un android genérico en una matríz de dispositivos.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Resultados/Resultados%20Wikipedia%20-%20VRT.png)
+
+De igual forma, se forzó la creación de una imágen usando un treshold de cero.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Resultados/Resultados%20Wikipedia%20-%20VRT%202.png)
