@@ -56,15 +56,9 @@ Nota: Debido al dispositivo usado (Nexus 5 API 26) había un test que siempre fa
 ### MutAPK
 Aquí se observa la generación de dos mutantes con MutAPK:
 
-![]()
+![](https://github.com/idromero556/ImagenesTaller1Pruebas/blob/master/gnu-mut-gene.png?raw=true)
 
-Se corrió una prueba BDT para el primer mutante.
 
-![]()
-
-El reporte obtenido para el BDT es el siguiente:
-
-![]()
 
 ## Wikipedia
 
