@@ -48,20 +48,22 @@ Tipos de pruebas que se realizaron con los elementos anteriores descritos en la 
 * Navegar por las páginas
 * Crear página
 * Editar página
-* Editar página con diferente alfabeto (Sprint 5)
-* Editar página con markdown (Sprint 5)
 * Eliminar página
 * Navegar por los POST
 * Crear Post
 * Editar Post
-* Editar Post con acentos (Sprint 5)
 * Eliminar Post
 * Navegar por los TAGS
 * Crear Tag
 * Editar Tag
 * Eliminar Tag
-* Configuración general de la aplicación (Sprint 5)
-* Cambio de password (Sprint 5)
+
+**Sprint 5:**
+* Editar página con diferente alfabeto
+* Editar página con markdown
+* Editar Post con acentos
+* Configuración general de la aplicación
+* Cambio de password
 
 # Tipos y niveles de pruebas 
 
