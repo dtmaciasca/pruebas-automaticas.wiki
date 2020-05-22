@@ -39,14 +39,16 @@ Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores d
 * Detalle Subcuenta
 * Crear Transacciones
 * Informes
-* Configuración (Sprint 5)
-* Exportaciones (Sprint 5)
-* Buscar cuentas (Sprint 5)
-* Buscar transacciones (Sprint 5)
-* Crear libro (Sprint 5)
-* Seleccionar libro (Sprint 5)
-* Programar transacciones (Sprint 5)
-* Administración libros (Sprint 5)
+
+Sprint 5
+* Configuración 
+* Exportaciones 
+* Buscar cuentas
+* Buscar transacciones 
+* Crear libro 
+* Cambiar libro 
+* Programar transacciones 
+* Administración libros 
 
 # Funcionalidades Core
 
