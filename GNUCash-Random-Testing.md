@@ -31,6 +31,10 @@ Realizar pruebas aleatoriamente con el siguiente comando:
 $ adb shell monkey -p org.gnucash.android -v 10000
 ~~~
 
+También se utilizó DroidBot para hacer pruebas siguiendo una heurística definida
+
+(DroidBot)[https://github.com/honeynet/droidbot]
+
 # Tipos y niveles de pruebas
 
 | Nivel de prueba  | Tipo de prueba  |
