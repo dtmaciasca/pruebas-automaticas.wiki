@@ -31,6 +31,12 @@ Tipos de pruebas que se realizaron con los elementos anteriores descritos en la 
 * Edición cuenta
 * Detalle cuenta
 * Crear Transacciones
+* Buscar cuentas (Sprint 5)
+* Buscar en la sección ayuda (Sprint 5)
+* Mostrar leyenda gráfico de barras (Sprint 5)
+* Crear libro (Sprint 5)
+* Validar formato del correo en exportar por defecto (Sprint 5)
+* Navegación del ménu (Sprint 5)
 
 # Tipos y niveles de pruebas 
 
