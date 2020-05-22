@@ -31,11 +31,13 @@ Tipos de pruebas que se realizaron con los elementos anteriores descritos en la 
 * Edición cuenta
 * Detalle cuenta
 * Crear Transacciones
-* Buscar cuentas (Sprint 5)
-* Buscar en la sección ayuda (Sprint 5)
-* Mostrar leyenda gráfico de barras (Sprint 5)
-* Crear libro (Sprint 5)
-* Navegación del menú (Sprint 5)
+
+**Sprint 5**
+* Buscar cuentas 
+* Buscar en la sección ayuda
+* Mostrar leyenda gráfico de barras
+* Crear libro
+* Navegación del menú
 
 # Tipos y niveles de pruebas 
 
