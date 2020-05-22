@@ -35,6 +35,7 @@ Tipos de pruebas que se realizaron con los elementos anteriores descritos en la 
 * Editar Subcuenta
 * Detalle Subcuenta
 * Crear Transacciones
+* Buscar cuenta
 
 # Tipos y niveles de pruebas 
 
