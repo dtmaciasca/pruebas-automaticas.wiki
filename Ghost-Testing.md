@@ -20,7 +20,7 @@ Repositorio: https://github.com/TryGhost/Ghost
  
 # Objetivos del proceso de pruebas.  
 
-Realizar pruebas e2e de las funcionalidades Core. <br/>
+Realizar pruebas e2e de las funcionalidades Core + nuevas pruebas introducidas en este sprint. <br/>
 Realizar las pruebas en dos proveedores diferentes: Cypress y Puppeteer.<br/>
 Conocer el flujo de las funcionalidades principales.
 
