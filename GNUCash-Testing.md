@@ -10,7 +10,7 @@ Repositorio: https://github.com/codinguser/gnucash-android
 
 ## Tiempo disponible para pruebas: 
 
-* 3 horas semanales de 1 persona. 
+* 8 horas semanales de 2 persona. 
 
 ## Recursos del proyecto: 
 
