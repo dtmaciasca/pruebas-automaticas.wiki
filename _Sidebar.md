@@ -51,6 +51,7 @@
         1. [Ghost](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-Testing)
         1. [Wikipedia](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-Testing)
         1. [GNUCash](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-Testing)
+   1. [Arquitectura final](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Arquitectura-final)
 * [Recopilación de resultados](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Recopilaci%C3%B3n-de-resultados)
 * [Reporte de incidentes](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Reporte-de-incidentes)
 * [Trello](https://trello.com/b/95ZKQfVi/grupo4-pruebas-automaticas)
