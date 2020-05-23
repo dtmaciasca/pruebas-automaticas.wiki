@@ -49,7 +49,7 @@
    1. [Bitácora](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Bit%C3%A1cora-(Sprint-5))
    1. [Estrategia de pruebas final](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Estrategia-de-pruebas)
         1. [Ghost](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Ghost-Testing)
-        1. [Wikipedia](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Wikipedia-Testing)
+        1. [Wikipedia](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias-Wikipedia)
         1. [GNUCash](https://github.com/dtmaciasca/pruebas-automaticas/wiki/GNUCash-Testing)
    1. [Arquitectura final](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Arquitectura-final)
 * [Recopilación de resultados](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Recopilaci%C3%B3n-de-resultados)
