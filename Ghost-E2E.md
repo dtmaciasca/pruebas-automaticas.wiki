@@ -58,13 +58,6 @@ Tipos de pruebas que se realizaron con los elementos anteriores descritos en la 
 * Editar Tag
 * Eliminar Tag
 
-**Sprint 5:**
-* Editar página con diferente alfabeto
-* Editar página con markdown
-* Editar Post con acentos
-* Configuración general de la aplicación
-* Cambio de password
-
 # Tipos y niveles de pruebas 
 
 **Nivel de prueba:** Pruebas de aceptación 
