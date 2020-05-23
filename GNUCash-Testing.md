@@ -38,3 +38,56 @@ Tipos de pruebas que se realizaron con los elementos anteriores descritos en la 
 **Nivel de prueba:** Pruebas de aceptación 
 
 **Tipo de prueba:** Pruebas E2E 
+
+# Pruebas exploratorias
+
+# Contexto de ejecución 
+
+## Tiempo disponible para pruebas: 
+
+* 8 horas semanales de 2 personas. 
+
+## Recursos del proyecto: 
+
+* Máquina local windows y Mac
+* Código fuente
+* Emulador Android Studio Nexus 5 API 26
+ 
+# Objetivos del proceso de pruebas.
+
+Adquirir conocimiento de las funcionalidades de la aplicación. <br/>
+Realizar las pruebas exploratorias de forma manual. <br/>
+Realizar pruebas exploratorias a la versión beta.<br/>
+Probar la aplicacion desde el emulador en un dispositivo tipo Nexua 5 API 26.  <br/>
+Realizar las pruebas de las funcionalidades Core.<br/>
+
+# Funcionalidades a probar 
+
+Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia:  
+
+Sprint 5
+* Configuración 
+* Exportaciones 
+* Buscar cuentas
+* Buscar transacciones 
+* Crear libro 
+* Cambiar libro 
+* Programar transacciones 
+* Administración libros 
+
+# Funcionalidades Core
+
+* Creación cuenta
+* Edición cuenta
+* Detalle cuenta
+* Crear Subcuenta
+* Editar Subcuenta
+* Detalle Subcuenta
+* Crear Transacciones
+
+# Tipos y niveles de pruebas
+
+| Nivel de prueba  | Tipo de prueba  |
+|---|---|
+| Pruebas de aceptación   | Pruebas exploratorias  |
+| Pruebas de unidad  | Pruebas unitarias  |
