@@ -14,7 +14,7 @@ Repositorio: https://github.com/TryGhost/Ghost
 
 ## Recursos del proyecto: 
 
-* Maquina local windows y 2 Mac
+* Maquina local Mac
 * Código fuente
 * Base de datos
  
