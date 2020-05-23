@@ -10,7 +10,7 @@ Repositorio: https://github.com/TryGhost/Ghost
 
 ## Tiempo disponible para pruebas: 
 
-* 8 horas semanales de 3 personas. 
+* 8 horas semanales de 1 persona. 
 
 ## Recursos del proyecto: 
 
