@@ -22,6 +22,7 @@ Repositorio: https://github.com/TryGhost/Ghost
 
 Realizar pruebas e2e de las funcionalidades Core + nuevas pruebas introducidas en este sprint. <br/>
 Realizar las pruebas en dos proveedores diferentes: Cypress y Puppeteer.<br/>
+Realizar pruebas exploratorias.<br/>
 Conocer el flujo de las funcionalidades principales.
 
 # Funcionalidades a probar 
