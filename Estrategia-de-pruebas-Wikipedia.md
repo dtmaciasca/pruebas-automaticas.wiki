@@ -64,19 +64,7 @@ Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores d
 
 * Cambiar idioma
 
-***Sprint 5***
-* Ver detalle de imagen
-* Hacer clic en el enlace de un artículo
-* Ordenar artículos en una lista
-* Ordenar listas por nombre ascendente 
-* Ordenar listas por nombre descendente
-* Ordenar listas por las más nuevas
-* Ordenar listas por las más viejas
-* Consultar un artículo de leer más
-* Cerrar pestañas
-* Ver historial de edición
-* Ver en el mapa
-* Ver página de charla
+
 
 # Tipos y niveles de pruebas 
 
