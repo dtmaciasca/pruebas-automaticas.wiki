@@ -15,3 +15,9 @@ Para el diagrama de desarrollo, se tienen dos dashboards que son la primera capa
 Tenemos dos puntos de entrada al sistema: El dashboard de Jenkins, para las pruebas móviles, y el dashboard Blue Ocean para la parte web. El dashboard de jenkins se conecta a un proyecto multiconfiguration por medio de dos plugins de Jenkins (Android emulator y matrix configuration). Estos se conectan a las diferentes tipos de pruebas, que ofrecen diferentes tipos de proveedor. Así, por ejemplo, Las pruebas E2E web las provee Cypress y Puppeteer. Al final, estas pruebas arrojan resultados que son compilados al final.
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Arquitectura%20final/Componente%20conector.jpeg)
+
+# Diagrama de despliegue
+
+Jenkins es deplegado en una máquina local junto con su base de datos. A su vez, Jenkins crea diferentes workspaces para los diferentes programas bajo prueba. Así, se crea un workspace local de Ghost, que incluye las pruebas y el programa, mientras que se crean diferentes workspaces para las diferentes configuraciones escogidas en la matriz de dispositivos de las aplicaciónes móviles. Por ejemplo, tendríamos un workspace para las pruebas en android 8.0 y otro para las pruebas en Android 9.0. Por último, tenemos un repositorio con los diferentes _forks_ de los programas a donde los desarrolladores suben las pruebas realizadas y los cambios en los scripts/pipelines.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Arquitectura%20final/Despliegue%20final.jpeg)
