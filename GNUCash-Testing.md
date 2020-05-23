@@ -6,6 +6,8 @@ Página: https://www.gnucash.org/
 
 Repositorio: https://github.com/codinguser/gnucash-android
 
+# Pruebas BDT
+
 # Contexto de ejecución 
 
 ## Tiempo disponible para pruebas: 
@@ -65,7 +67,6 @@ Realizar las pruebas de las funcionalidades Core.<br/>
 
 Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia:  
 
-Sprint 5
 * Configuración 
 * Exportaciones 
 * Buscar cuentas
