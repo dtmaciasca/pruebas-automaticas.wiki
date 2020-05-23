@@ -14,7 +14,7 @@ Repositorio: https://github.com/codinguser/gnucash-android
 
 ## Recursos del proyecto: 
 
-* Maquina local Windows
+* Maquina local Windows y Mac
 * Código fuente
 * Emulador Android Studio
  
