@@ -50,3 +50,17 @@ Para los programas móviles, el proyecto está gobernado por un archivo Bash (Je
 ## GNUCash
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Arquitectura%20final/Parametros%20entrada%20movil%202.jpeg)
+
+# Matriz de dispositivos
+
+## Web
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Arquitectura%20final/Matriz%20de%20dispositivos%20web.png)
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Arquitectura%20final/Configuraci%C3%B3n%20matriz%20web.png)
+
+## Móvil
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Arquitectura%20final/Matriz%20de%20dispositivos%20movil.png)
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Arquitectura%20final/Configuracion%20matriz%20movil.png)
