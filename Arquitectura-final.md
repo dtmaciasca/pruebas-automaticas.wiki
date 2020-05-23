@@ -9,3 +9,9 @@ En el siguiente diagrama de contexto podemos ver cómo se divide la solución de
 Para el diagrama de desarrollo, se tienen dos dashboards que son la primera capa con la que el usuario interactúa. Esta capa se comunica con el orquestador (Proyectos pipeline y multiconfiguration), y con un generador de datos el cual es una capa con la que se va a dar el insumo para trabajar los datos de las diferentes pruebas. Estos orquestadores se comunican a los diferentes programas por medio de proveedores de pruebas para finalmente generar resultados que son mostrados por medio de los diferentes dashboard configurados.
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Arquitectura%20final/Diagrama%20de%20desarrollo.jpeg)
+
+# Diagrama componente conector
+
+Tenemos dos puntos de entrada al sistema: El dashboard de Jenkins, para las pruebas móviles, y el dashboard Blue Ocean para la parte web. El dashboard de jenkins se conecta a un proyecto multiconfiguration por medio de dos plugins de Jenkins (Android emulator y matrix configuration). Estos se conectan a las diferentes tipos de pruebas, que ofrecen diferentes tipos de proveedor. Así, por ejemplo, Las pruebas E2E web las provee Cypress y Puppeteer. Al final, estas pruebas arrojan resultados que son compilados al final.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Arquitectura%20final/Componente%20conector.jpeg)
