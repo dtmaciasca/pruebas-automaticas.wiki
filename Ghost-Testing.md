@@ -68,6 +68,7 @@ Tipos de pruebas que se realizaron con los elementos anteriores descritos en la 
 
 # Tipos y niveles de pruebas 
 
-**Nivel de prueba:** Pruebas de aceptación 
-
-**Tipo de prueba:** Pruebas E2E 
+| Nivel de prueba  | Tipo de prueba  |
+|---|---|
+| Pruebas de aceptación   | Pruebas exploratorias  |
+| Pruebas de aceptación   | Pruebas E2E  |
